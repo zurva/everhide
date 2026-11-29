@@ -8,6 +8,9 @@
 - [x] Add Working Gloves as a product category and list EH-WG-002 with the supplied description, overview, specifications, and ordered gallery.
 - [x] Align EH-WG-002 across the catalog, homepage category and featured listings, product details, inquiry selector, footer, and sitemap.
 - [x] Verify the Working Gloves category and EH-WG-002 product page, including all five gallery photos.
-- [ ] Add EH-WG-001 before EH-WG-002 with the supplied description, overview, specifications, and ordered gallery.
-- [ ] Align EH-WG-001 across the catalog, homepage category and featured listings, product details, inquiry selector, and sitemap.
-- [ ] Verify Working Gloves order, EH-WG-001 details, specifications, and all five gallery photos.
+- [x] Add EH-WG-001 before EH-WG-002 with the supplied description, overview, specifications, and ordered gallery.
+- [x] Align EH-WG-001 across the catalog, homepage category and featured listings, product details, inquiry selector, and sitemap.
+- [x] Verify Working Gloves order, EH-WG-001 details, specifications, and all five gallery photos.
+- [ ] Replace the company profile PDF with the new supplied document everywhere it is offered.
+- [ ] Make ISO certification prominent and replace manufacturer-partner wording with direct manufacturer wording sitewide.
+- [ ] Verify all company profile download points and confirm the company copy is consistent across the site.
