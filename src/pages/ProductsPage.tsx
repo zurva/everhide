@@ -311,14 +311,14 @@ const ProductsPage = () => {
   return (
     <Layout>
       <SEO
-        title="Leather Gloves Catalog – Biker, Boxing & Working | EVERHIDE Global"
-        description="Browse premium leather gloves from EVERHIDE Global: biker, racing, dressing, boxing, and work gloves. Bulk and private label production from Pakistan."
-        keywords="leather gloves catalog, biker gloves wholesale, dressing gloves exporter, boxing gloves, working gloves wholesale, bulk leather gloves Pakistan"
+        title="Leather Gloves from an ISO-Certified Manufacturer | EVERHIDE Global"
+        description="Browse premium biker, racing, dressing, boxing, and work gloves manufactured by EVERHIDE Global, a Pakistan-based ISO-certified manufacturer."
+        keywords="leather gloves catalog, ISO-certified manufacturer, biker gloves wholesale, dressing gloves, boxing gloves, working gloves wholesale, bulk leather gloves Pakistan"
       />
       {/* Hero Section */}
       <PageBanner
         title="Our Products"
-        subtitle="Explore premium biker, dressing, boxing, and working gloves designed for global B2B markets."
+        subtitle="Explore biker, dressing, boxing, and working gloves made by EVERHIDE, an ISO-certified manufacturer for global B2B markets."
       />
 
       {/* Filters & Products */}

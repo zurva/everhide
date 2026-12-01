@@ -8,8 +8,8 @@ const reasons = [
   },
   {
     icon: Settings,
-    title: "Reliable Production Partners",
-    description: "We partner with experienced, ISO-certified manufacturing partners",
+    title: "ISO-Certified Manufacturer",
+    description: "EVERHIDE manufactures leather gloves under ISO-certified quality systems",
   },
   {
     icon: ShieldCheck,
@@ -43,7 +43,7 @@ const WhyChooseUs = () => {
             Why Choose <span className="text-primary">EVERHIDE</span>?
           </h2>
           <p className="section-subtitle mx-auto">
-            As an export partner, we combine premium materials, ISO-certified manufacturing partnerships, and strict quality control systems to deliver leather gloves that meet international performance and reliability standards.
+            As an ISO-certified leather glove manufacturer, we combine premium materials, strict quality control, and export coordination to meet international performance and reliability standards.
           </p>
         </div>
 

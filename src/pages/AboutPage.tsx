@@ -6,6 +6,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Target, Eye, Award, Users, Globe, Factory, FileText } from "lucide-react";
 import icon from "@/assets/everhide-icon.jpeg";
 import heroGloves from "@/assets/about-our-story.png";
+import companyProfileAsset from "@/assets/company-profile.pdf.asset.json";
 
 const AboutPage = () => {
   const values = [
@@ -34,14 +35,14 @@ const AboutPage = () => {
   return (
     <Layout>
       <SEO
-        title="About EVERHIDE Global – Pakistan Leather Gloves Exporter"
-        description="EVERHIDE Global is a Pakistan-based export & product development partner for premium leather gloves. Bulk and private label for international B2B markets."
+        title="About EVERHIDE Global – ISO-Certified Leather Gloves Manufacturer"
+        description="Learn about EVERHIDE Global, a Pakistan-based ISO-certified manufacturer of premium leather gloves for international B2B markets."
         keywords="about EVERHIDE, leather gloves manufacturer Pakistan, B2B leather exporter, private label gloves"
       />
       {/* Hero Section */}
       <PageBanner
         title={<>About EVER<span className="text-primary">HIDE</span></>}
-        subtitle="A legacy of excellence in leather goods manufacturing, serving global markets with premium quality products."
+        subtitle="A Pakistan-based ISO-certified manufacturer of premium leather gloves for global B2B markets."
       />
 
       {/* Company Story */}
@@ -63,17 +64,16 @@ const AboutPage = () => {
               <div className="accent-line" />
               <h2 className="section-title">Our Story</h2>
               <p className="text-muted-foreground leading-relaxed">
-                EVER<span className="text-primary">HIDE</span> Global is a Pakistan-based export and product development partner specializing in
-                premium leather gloves for international B2B markets.
+                EVER<span className="text-primary">HIDE</span> Global is a Pakistan-based, ISO-certified manufacturer specializing in
+                premium leather gloves for international brands, distributors, and importers.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                We work with brands, distributors, and importers across the United States, Europe, and other global regions,
-                supporting bulk production, OEM, and private label manufacturing with a strong focus on consistency and reliability.
+                We manufacture motorcycle, boxing, dressing, and working gloves for buyers across the United States, Europe, and other global regions.
+                We support bulk orders, OEM, and private-label production with a strong focus on consistency and reliability.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Our production is carried out through a trusted network of experienced manufacturing partners, allowing us to
-                maintain close control over quality, materials, and production timelines. This structure ensures consistent
-                product standards and reliable performance across repeat bulk orders.
+                Our team manages production through structured processes and strict quality checks. As the manufacturer, we maintain
+                close control over materials, quality, and production timelines, supporting consistent standards across repeat bulk orders.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 We specialize in leather gloves, including riding, boxing, and fashion gloves, with ongoing product development
@@ -81,10 +81,10 @@ const AboutPage = () => {
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 EVER<span className="text-primary">HIDE</span> Global is built on clear communication, practical product development, and
-                dependable export handling, positioning us as a long-term supply partner, not just a transactional supplier.
+                dependable export handling, making us a reliable direct manufacturer for repeat bulk orders.
               </p>
               <div className="pt-2">
-                <a href="/company-profile.pdf" download target="_blank" rel="noopener noreferrer">
+                <a href={companyProfileAsset.url} download target="_blank" rel="noopener noreferrer">
                   <Button size="lg" variant="outline">
                     <FileText className="mr-2 h-5 w-5" />
                     Download Company Profile

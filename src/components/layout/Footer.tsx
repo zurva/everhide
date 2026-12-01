@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { Phone, Mail, MapPin, Linkedin, Instagram, Facebook, Download, FileText } from "lucide-react";
 import logo from "@/assets/everhide-logo.jpeg";
 import CatalogDownloadModal from "@/components/CatalogDownloadModal";
+import companyProfileAsset from "@/assets/company-profile.pdf.asset.json";
 
 const Footer = () => {
   const [catalogOpen, setCatalogOpen] = useState(false);
@@ -28,7 +29,7 @@ const Footer = () => {
           <div className="space-y-4">
             <img src={logo} alt="EVERHIDE" className="h-12 w-auto bg-white p-2 rounded" />
             <p className="text-muted-foreground text-sm leading-relaxed">
-              EverHide Global is a Pakistan-based export and product development partner specializing in premium leather gloves for international B2B markets, serving brands, distributors, and importers across the US, Europe, and beyond.
+              EverHide Global is a Pakistan-based ISO-certified manufacturer of premium leather gloves for international B2B markets, serving brands, distributors, and importers across the US, Europe, and beyond.
             </p>
             <div className="flex flex-col gap-2">
               <button
@@ -40,7 +41,7 @@ const Footer = () => {
                 Download Product Catalog
               </button>
               <a
-                href="/company-profile.pdf"
+                href={companyProfileAsset.url}
                 download
                 target="_blank"
                 rel="noopener noreferrer"

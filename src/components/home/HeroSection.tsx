@@ -9,6 +9,7 @@ import heroBanner3 from "@/assets/home-banner-3.webp";
 import heroBanner4 from "@/assets/home-banner-4.webp";
 import heroBanner5 from "@/assets/home-banner-5.webp";
 import heroBannerMobile from "@/assets/home-banner-mobile.webp";
+import companyProfileAsset from "@/assets/company-profile.pdf.asset.json";
 
 const slides: { src: string; position: string }[] = [
   { src: heroBanner1, position: "right bottom" },
@@ -65,7 +66,7 @@ const HeroSection = () => {
         <div className="max-w-2xl text-left space-y-6 animate-slide-up">
           <div className="inline-block">
             <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm">
-              Premium Leather Goods Exporter
+              ISO-Certified Manufacturer
             </span>
           </div>
 
@@ -75,7 +76,7 @@ const HeroSection = () => {
           </h1>
 
           <p className="text-lg md:text-xl text-white/85 max-w-lg">
-            We export premium leather gloves and accessories, produced through our ISO-certified manufacturing partners, for wholesalers, importers, and distributors worldwide.
+            We manufacture premium leather gloves and accessories in Pakistan for wholesalers, importers, and distributors worldwide.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-4">
@@ -90,7 +91,7 @@ const HeroSection = () => {
                 View Products
               </Button>
             </Link>
-            <a href="/company-profile.pdf" download target="_blank" rel="noopener noreferrer">
+            <a href={companyProfileAsset.url} download target="_blank" rel="noopener noreferrer">
               <Button size="lg" variant="outline" className="text-base bg-transparent border-white text-white hover:bg-white hover:text-secondary">
                 <Building2 className="mr-2 h-5 w-5" />
                 Company Profile

@@ -4,7 +4,7 @@ import { ArrowRight, Award, Globe, Factory } from "lucide-react";
 
 const WelcomeSection = () => {
   const highlights = [
-    { icon: Factory, label: "Trusted Manufacturing Partners" },
+    { icon: Factory, label: "ISO-Certified Manufacturer" },
     { icon: Globe, label: "Global Export" },
     { icon: Award, label: "Premium Quality" },
   ];
@@ -18,16 +18,16 @@ const WelcomeSection = () => {
             Welcome to EVER<span className="text-primary">HIDE</span>
           </h2>
           <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-            EVER<span className="text-primary">HIDE</span> Global is a Pakistan-based export company that partners with ISO-certified manufacturing partners, specializing in premium leather gloves for international B2B buyers across the United States, Europe, and global markets.
+            EVER<span className="text-primary">HIDE</span> Global is a Pakistan-based, ISO-certified manufacturer specializing in premium leather gloves for international B2B buyers across the United States, Europe, and global markets.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-6">
-            Our product range includes motorcycle gloves, boxing gloves, and leather dressing gloves, developed using high-grade materials and produced by our experienced manufacturing partners to meet international standards of durability, performance, and consistency.
+            Our product range includes motorcycle, boxing, dressing, and working gloves, developed and manufactured by EVERHIDE using high-grade materials and quality-controlled production to meet international standards of durability, performance, and consistency.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-6">
-            We provide reliable sourcing, strict quality control, and complete export coordination, ensuring every order meets buyer expectations,from sampling to bulk production and final delivery.
+            We manage production directly with strict quality control and complete export coordination, ensuring every order meets buyer expectations from sampling to bulk production and final delivery.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-8">
-            With a focus on long-term partnerships, transparent communication, and flexible order quantities, EVER<span className="text-primary">HIDE</span> Global supports brands, wholesalers, and distributors looking for a dependable leather gloves supply partner.
+            With a focus on long-term customer relationships, transparent communication, and flexible order quantities, EVER<span className="text-primary">HIDE</span> Global serves brands, wholesalers, and distributors as a dependable leather glove manufacturer.
           </p>
 
           {/* Highlights */}

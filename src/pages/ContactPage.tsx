@@ -95,13 +95,13 @@ const ContactPage = () => {
     <Layout>
       <SEO
         title="Contact EVERHIDE Global – Bulk Leather Gloves Inquiry"
-        description="Contact EVERHIDE Global for bulk leather gloves quotes, private label production and B2B export inquiries. Based in TajBagh Beri Gali, House 17, Harbanspura, Lahore, Pakistan."
+        description="Contact EVERHIDE Global, a Pakistan-based ISO-certified leather gloves manufacturer, for bulk quotes, private-label production, and B2B inquiries."
         keywords="contact leather gloves exporter, bulk gloves quote Pakistan, private label gloves inquiry"
       />
       {/* Hero Section */}
       <PageBanner
         title="Contact Us"
-        subtitle="Ready to discuss your requirements? Get in touch with our team for quotes, samples, or any inquiries."
+        subtitle="Contact our ISO-certified leather glove manufacturing team for quotes, samples, or bulk inquiries."
       />
 
       {/* Contact Section */}

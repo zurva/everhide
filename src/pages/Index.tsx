@@ -18,7 +18,7 @@ const Index = () => {
     url: "https://everhideglobal.com",
     logo: "https://everhideglobal.com/favicon.ico",
     description:
-      "Pakistan-based B2B exporter of premium leather gloves, partnering with ISO-certified manufacturing partners to serve international wholesalers, distributors, and private label brands.",
+      "Pakistan-based ISO-certified manufacturer of premium leather gloves for wholesalers, distributors, and private-label brands worldwide.",
     address: {
       "@type": "PostalAddress",
       streetAddress: "TajBagh Beri Gali, House 17, Harbanspura",
@@ -42,9 +42,9 @@ const Index = () => {
   return (
     <Layout>
       <SEO
-        title="EVERHIDE Global – Pakistan Leather Gloves Exporter"
-        description="B2B exporter of premium leather gloves from Pakistan. We partner with ISO-certified manufacturing partners for bulk and private label production for global brands, distributors and importers."
-        keywords="Pakistan leather gloves exporter, bulk leather gloves supplier, private label leather gloves, B2B leather gloves exporter, riding gloves exporter, OEM leather gloves"
+        title="EVERHIDE Global – ISO-Certified Leather Gloves Manufacturer"
+        description="Pakistan-based ISO-certified manufacturer of premium leather gloves for bulk, OEM, and private-label orders from global brands, distributors, and importers."
+        keywords="Pakistan leather gloves manufacturer, ISO-certified gloves manufacturer, bulk leather gloves, private label leather gloves, B2B glove manufacturing, OEM leather gloves"
         jsonLd={orgSchema}
       />
       <HeroSection />

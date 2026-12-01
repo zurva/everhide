@@ -33,7 +33,7 @@ const Header = () => {
                 <span>owner@everhideglobal.com</span>
               </a>
             </div>
-            <span className="text-muted-foreground hidden lg:block">Exporter & Product Development Partner</span>
+            <span className="text-muted-foreground hidden lg:block">ISO-Certified Manufacturer</span>
           </div>
         </div>
       </div>
