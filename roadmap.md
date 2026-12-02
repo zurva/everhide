@@ -11,6 +11,6 @@
 - [x] Add EH-WG-001 before EH-WG-002 with the supplied description, overview, specifications, and ordered gallery.
 - [x] Align EH-WG-001 across the catalog, homepage category and featured listings, product details, inquiry selector, and sitemap.
 - [x] Verify Working Gloves order, EH-WG-001 details, specifications, and all five gallery photos.
-- [ ] Replace the company profile PDF with the new supplied document everywhere it is offered.
-- [ ] Make ISO certification prominent and replace manufacturer-partner wording with direct manufacturer wording sitewide.
-- [ ] Verify all company profile download points and confirm the company copy is consistent across the site.
+- [x] Replace the company profile PDF with the new supplied document and route every profile link to it.
+- [x] Make ISO certification prominent and replace manufacturer-partner wording with direct manufacturer wording sitewide.
+- [x] Verify profile downloads from the homepage, About page, and footer match the supplied PDF; confirm updated company copy.

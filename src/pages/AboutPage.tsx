@@ -8,6 +8,8 @@ import icon from "@/assets/everhide-icon.jpeg";
 import heroGloves from "@/assets/about-our-story.png";
 import companyProfileAsset from "@/assets/company-profile.pdf.asset.json";
 
+const companyProfileUrl = import.meta.env.DEV ? "/company-profile.pdf" : companyProfileAsset.url;
+
 const AboutPage = () => {
   const values = [
     {
@@ -84,7 +86,7 @@ const AboutPage = () => {
                 dependable export handling, making us a reliable direct manufacturer for repeat bulk orders.
               </p>
               <div className="pt-2">
-                <a href={companyProfileAsset.url} download target="_blank" rel="noopener noreferrer">
+                <a href={companyProfileUrl} download target="_blank" rel="noopener noreferrer">
                   <Button size="lg" variant="outline">
                     <FileText className="mr-2 h-5 w-5" />
                     Download Company Profile

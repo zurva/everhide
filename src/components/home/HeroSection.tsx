@@ -11,6 +11,8 @@ import heroBanner5 from "@/assets/home-banner-5.webp";
 import heroBannerMobile from "@/assets/home-banner-mobile.webp";
 import companyProfileAsset from "@/assets/company-profile.pdf.asset.json";
 
+const companyProfileUrl = import.meta.env.DEV ? "/company-profile.pdf" : companyProfileAsset.url;
+
 const slides: { src: string; position: string }[] = [
   { src: heroBanner1, position: "right bottom" },
   { src: heroBanner2, position: "right bottom" },
@@ -65,7 +67,7 @@ const HeroSection = () => {
       <div className="relative z-10 w-full px-6 md:px-12 lg:px-16">
         <div className="max-w-2xl text-left space-y-6 animate-slide-up">
           <div className="inline-block">
-            <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm">
+            <span className="bg-primary text-primary-foreground px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm">
               ISO-Certified Manufacturer
             </span>
           </div>
@@ -91,7 +93,7 @@ const HeroSection = () => {
                 View Products
               </Button>
             </Link>
-            <a href={companyProfileAsset.url} download target="_blank" rel="noopener noreferrer">
+            <a href={companyProfileUrl} download target="_blank" rel="noopener noreferrer">
               <Button size="lg" variant="outline" className="text-base bg-transparent border-white text-white hover:bg-white hover:text-secondary">
                 <Building2 className="mr-2 h-5 w-5" />
                 Company Profile

@@ -5,6 +5,8 @@ import logo from "@/assets/everhide-logo.jpeg";
 import CatalogDownloadModal from "@/components/CatalogDownloadModal";
 import companyProfileAsset from "@/assets/company-profile.pdf.asset.json";
 
+const companyProfileUrl = import.meta.env.DEV ? "/company-profile.pdf" : companyProfileAsset.url;
+
 const Footer = () => {
   const [catalogOpen, setCatalogOpen] = useState(false);
   const quickLinks = [
@@ -41,7 +43,7 @@ const Footer = () => {
                 Download Product Catalog
               </button>
               <a
-                href={companyProfileAsset.url}
+                href={companyProfileUrl}
                 download
                 target="_blank"
                 rel="noopener noreferrer"
