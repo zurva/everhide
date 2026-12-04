@@ -67,7 +67,7 @@ const HeroSection = () => {
       <div className="relative z-10 w-full px-6 md:px-12 lg:px-16">
         <div className="max-w-2xl text-left space-y-6 animate-slide-up">
           <div className="inline-block">
-            <span className="bg-primary text-primary-foreground px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm">
+            <span className="bg-background text-foreground border border-primary px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm">
               ISO-Certified Manufacturer
             </span>
           </div>
