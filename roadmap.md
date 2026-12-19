@@ -23,3 +23,6 @@
 
 - [x] Add the four official social links with grouped header icons and update footer, Contact, and homepage metadata.
 - [x] Verify desktop and mobile layouts and all social link destinations.
+
+- [x] Fix certificate badge images, document preview, and PDF delivery on external hosting.
+- [x] Verify desktop/mobile images, enlargement, and both original PDF downloads.

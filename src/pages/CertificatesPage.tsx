@@ -4,12 +4,13 @@ import Layout from "@/components/layout/Layout";
 import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
-import isoBadge from "@/assets/iso-9001-badge.png.asset.json";
-import lcciBadge from "@/assets/lcci-badge.png.asset.json";
-import fbrBadge from "@/assets/fbr-badge.png.asset.json";
-import tdapBadge from "@/assets/tdap-badge.webp.asset.json";
-import certificate from "@/assets/everhide-iso-9001-certificate.pdf.asset.json";
-import certificatePreview from "@/assets/everhide-iso-certificate-preview.jpg.asset.json";
+import isoBadge from "@/assets/iso-9001-badge.webp";
+import lcciBadge from "@/assets/lcci-badge.webp";
+import fbrBadge from "@/assets/fbr-badge.webp";
+import tdapBadge from "@/assets/tdap-badge.webp";
+// Ship the original PDF with the site; external hosts do not serve Lovable asset paths.
+const certificateUrl = "/downloads/everhide-iso-9001-certificate.pdf";
+import certificatePreview from "@/assets/everhide-iso-certificate-preview.webp";
 
 const badges = [
   { image: isoBadge, name: "ISO 9001:2015", description: "Quality management certification", label: "Certified" },
@@ -59,7 +60,7 @@ const CertificatesPage = () => (
         <ul className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
           {badges.map((badge) => (
             <li key={badge.name} className="rounded-xl border border-border bg-card text-card-foreground p-4 sm:p-6 text-center">
-              <img src={badge.image.url} alt={`${badge.name} badge`} width={768} height={768} className="h-28 sm:h-36 w-28 sm:w-36 object-contain mx-auto mb-5" />
+              <img src={badge.image} alt={`${badge.name} badge`} width={768} height={768} className="h-28 sm:h-36 w-28 sm:w-36 object-contain mx-auto mb-5" />
               <h3 className="text-lg mb-2">{badge.name}</h3>
               <p className="text-sm text-muted-foreground leading-relaxed min-h-10">{badge.description}</p>
               <span className="inline-flex items-center gap-1.5 mt-4 rounded-full bg-accent text-foreground border border-primary/20 px-3 py-1 text-xs font-semibold">
@@ -86,7 +87,7 @@ const CertificatesPage = () => (
             <figure className="bg-card border border-border rounded-xl p-4 sm:p-6 shadow-card">
               <DialogTrigger asChild>
                 <button type="button" aria-label="Enlarge ISO 9001:2015 certificate" className="block w-full rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4">
-                  <img src={certificatePreview.url} alt="EVERHIDE Global ISO 9001:2015 certificate, number PK64773A" width={768} height={994} className="w-full h-auto object-contain" />
+                  <img src={certificatePreview} alt="EVERHIDE Global ISO 9001:2015 certificate, number PK64773A" width={768} height={994} className="w-full h-auto object-contain" />
                   <span className="flex justify-center items-center gap-2 pt-4 text-sm font-semibold text-foreground"><Expand className="h-4 w-4" aria-hidden="true" /> Click to enlarge certificate</span>
                 </button>
               </DialogTrigger>
@@ -97,9 +98,9 @@ const CertificatesPage = () => (
                 <DialogTitle>ISO 9001:2015 — PK64773A</DialogTitle>
                 <DialogDescription>Original EVERHIDE Global certificate. Scroll to view the complete document.</DialogDescription>
               </DialogHeader>
-              <img src={certificatePreview.url} alt="Enlarged EVERHIDE Global ISO 9001:2015 certificate" width={768} height={994} className="w-full h-auto" />
+              <img src={certificatePreview} alt="Enlarged EVERHIDE Global ISO 9001:2015 certificate" width={768} height={994} className="w-full h-auto" />
               <Button asChild variant="secondary" className="w-full sm:w-auto sm:justify-self-start">
-                <a href={certificate.url} download="EVERHIDE-ISO-9001-2015-Certificate.pdf"><Download aria-hidden="true" /> Download certificate (PDF)</a>
+                <a href={certificateUrl} download="EVERHIDE-ISO-9001-2015-Certificate.pdf"><Download aria-hidden="true" /> Download certificate (PDF)</a>
               </Button>
             </DialogContent>
           </Dialog>
@@ -132,7 +133,7 @@ const CertificatesPage = () => (
               <p className="text-xs text-muted-foreground">Use certificate number <strong className="text-foreground">PK64773A</strong> on the issuer’s website.</p>
             </div>
             <Button asChild variant="secondary" size="lg" className="w-full sm:w-auto">
-              <a href={certificate.url} download="EVERHIDE-ISO-9001-2015-Certificate.pdf"><Download aria-hidden="true" /> Download certificate (PDF)</a>
+              <a href={certificateUrl} download="EVERHIDE-ISO-9001-2015-Certificate.pdf"><Download aria-hidden="true" /> Download certificate (PDF)</a>
             </Button>
             <p className="text-xs text-muted-foreground">PDF · 647 KB · Original document, unchanged</p>
           </div>

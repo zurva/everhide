@@ -6,3 +6,5 @@
 - Keep a local public copy of downloadable PDFs that also use CDN pointers when Vite preview cannot resolve platform asset URLs, so local download links remain functional.
 - Keep new product entries aligned across the catalog, featured collection, detail pages, and inquiry selector so buyers can discover and inquire about every model.
 - Render optional product-specification fields by their supplied names and only when present, so category-specific details remain accurate without invented placeholder values.
+
+- Bundle certificate badge and preview images and serve certificate PDFs from public downloads so external hosting does not depend on Lovable-only asset paths.
