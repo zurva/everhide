@@ -14,3 +14,5 @@
 - [x] Replace the company profile PDF with the new supplied document and route every profile link to it.
 - [x] Make ISO certification prominent and replace manufacturer-partner wording with direct manufacturer wording sitewide.
 - [x] Verify profile downloads from the homepage, About page, and footer match the supplied PDF; confirm updated company copy.
+- [x] Store all four supplied 2026 catalogs as permanent website assets and connect every existing catalog button to them.
+- [x] Verify checklist selection and all four exact PDF downloads, then save the completed change for publishing.

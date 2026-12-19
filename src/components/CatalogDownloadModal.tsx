@@ -9,6 +9,10 @@ import {
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Download, FileDown } from "lucide-react";
+import dressingCatalog from "@/assets/dressing-catalog-2026.pdf.asset.json";
+import motorcycleCatalog from "@/assets/motorcycle-catalog-2026.pdf.asset.json";
+import workingCatalog from "@/assets/working-catalog-2026.pdf.asset.json";
+import boxingCatalog from "@/assets/boxing-catalog-2026.pdf.asset.json";
 
 interface CatalogOption {
   id: string;
@@ -19,16 +23,28 @@ interface CatalogOption {
 
 const CATALOGS: CatalogOption[] = [
   {
+    id: "dressing",
+    label: "Dressing Gloves Catalog",
+    url: dressingCatalog.url,
+    filename: "EverHide-Dressing-Gloves-Catalog-2026.pdf",
+  },
+  {
     id: "motorcycle",
     label: "Motorcycle Gloves Catalog",
-    url: "/everhide-catalog.pdf",
-    filename: "EverHide-Motorcycle-Gloves-Catalog.pdf",
+    url: motorcycleCatalog.url,
+    filename: "EverHide-Motorcycle-Gloves-Catalog-2026.pdf",
+  },
+  {
+    id: "working",
+    label: "Working Gloves Catalog",
+    url: workingCatalog.url,
+    filename: "EverHide-Working-Gloves-Catalog-2026.pdf",
   },
   {
     id: "boxing",
     label: "Boxing Gloves Catalog",
-    url: "/assets/boxing-gloves-catalog.pdf",
-    filename: "EverHide-Boxing-Gloves-Catalog.pdf",
+    url: boxingCatalog.url,
+    filename: "EverHide-Boxing-Gloves-Catalog-2026.pdf",
   },
 ];
 
@@ -39,7 +55,9 @@ interface Props {
 
 const CatalogDownloadModal = ({ open, onOpenChange }: Props) => {
   const [selected, setSelected] = useState<Record<string, boolean>>({
+    dressing: true,
     motorcycle: true,
+    working: true,
     boxing: true,
   });
   const [error, setError] = useState("");
