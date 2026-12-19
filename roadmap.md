@@ -16,3 +16,7 @@
 - [x] Verify profile downloads from the homepage, About page, and footer match the supplied PDF; confirm updated company copy.
 - [x] Store all four supplied 2026 catalogs as permanent website assets and connect every existing catalog button to them.
 - [x] Verify checklist selection and all four exact PDF downloads, then save the completed change for publishing.
+
+- [x] Create the sample-inspired certificates page with four supplied badges and the original ISO certificate.
+- [x] Label the LCCI, FBR, and TDAP badges using the owner’s confirmation.
+- [x] Connect page navigation and verify desktop/mobile layout, certificate enlargement, and exact PDF download.

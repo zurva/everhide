@@ -9,6 +9,7 @@ const navLinks = [
   { name: "Home", path: "/" },
   { name: "About Us", path: "/about" },
   { name: "Products", path: "/products" },
+  { name: "Certificates", path: "/certificates" },
   { name: "Contact Us", path: "/contact" },
 ];
 
@@ -86,6 +87,9 @@ const Header = () => {
               variant="ghost"
               size="icon"
               className="lg:hidden"
+              aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-expanded={isMenuOpen}
+              aria-controls="mobile-navigation"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
             >
               {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -95,7 +99,7 @@ const Header = () => {
 
         {/* Navigation Menu */}
         {isMenuOpen && (
-          <nav className="mt-4 pb-4 border-t pt-4 animate-slide-up">
+          <nav id="mobile-navigation" className="mt-4 pb-4 border-t pt-4 animate-slide-up">
             <div className="flex flex-col gap-1">
               {navLinks.map((link) => {
                 const isActive = location.pathname === link.path;
