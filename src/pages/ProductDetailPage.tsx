@@ -247,7 +247,7 @@ const productsData: Record<string, {
       "Custom leather shades and cuff binding colors",
     ],
     sizes: ["S", "M", "L", "XL", "XXL", "3XL"],
-    moq: "25 pairs",
+    moq: "100 pairs",
     features: [
       "100% genuine soft cowhide leather construction",
       "Made with leather",
@@ -302,7 +302,7 @@ const productsData: Record<string, {
       "Custom leather and canvas combinations",
     ],
     sizes: ["S", "M", "L", "XL", "XXL", "3XL"],
-    moq: "25 pairs",
+    moq: "100 pairs",
     features: [
       "100% genuine soft cowhide leather palm, index finger, and thumb",
       "Made with leather",
