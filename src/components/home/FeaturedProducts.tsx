@@ -29,20 +29,6 @@ import ehWg002Main from "@/assets/eh-wg-002-main.webp";
 
 const products = [
   {
-    id: "25",
-    name: "Everhide Premium Genuine Soft Leather Working Gloves",
-    category: "Working Gloves",
-    image: ehWg001Main,
-    productCode: "EH-WG-001",
-  },
-  {
-    id: "24",
-    name: "Everhide Soft Leather Palm & Striped Canvas Safety Cuff Rigger Work Gloves",
-    category: "Working Gloves",
-    image: ehWg002Main,
-    productCode: "EH-WG-002",
-  },
-  {
     id: "21",
     name: "Everhide Professional Long Cuff Motorcycle Racing Gloves",
     category: "Biker Gloves",
@@ -202,6 +188,20 @@ const products = [
     category: "Boxing Gloves",
     image: ehBg005Main,
     productCode: "EH-BG-005",
+  },
+  {
+    id: "25",
+    name: "Everhide Premium Genuine Soft Leather Working Gloves",
+    category: "Working Gloves",
+    image: ehWg001Main,
+    productCode: "EH-WG-001",
+  },
+  {
+    id: "24",
+    name: "Everhide Soft Leather Palm & Striped Canvas Safety Cuff Rigger Work Gloves",
+    category: "Working Gloves",
+    image: ehWg002Main,
+    productCode: "EH-WG-002",
   },
 ];
 
