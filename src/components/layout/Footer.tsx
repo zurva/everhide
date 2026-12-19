@@ -1,8 +1,9 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Phone, Mail, MapPin, Linkedin, Instagram, Facebook, Download, FileText } from "lucide-react";
+import { Phone, Mail, MapPin, Download, FileText } from "lucide-react";
 import logo from "@/assets/everhide-logo.jpeg";
 import CatalogDownloadModal from "@/components/CatalogDownloadModal";
+import { socialProfiles } from "@/components/SocialLinks";
 import companyProfileAsset from "@/assets/company-profile.pdf.asset.json";
 
 const companyProfileUrl = import.meta.env.DEV ? "/company-profile.pdf" : companyProfileAsset.url;
@@ -136,39 +137,15 @@ const Footer = () => {
                   <span>+92 322 6609155</span>
                 </a>
               </li>
-              <li>
-                <a
-                  href="https://www.linkedin.com/company/everhideglobal/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors text-sm"
-                >
-                  <Linkedin className="h-4 w-4 flex-shrink-0" />
-                  <span>LinkedIn</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.instagram.com/everhideglobal/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors text-sm"
-                >
-                  <Instagram className="h-4 w-4 flex-shrink-0" />
-                  <span>Instagram</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.facebook.com/share/1CJRGC9feZ/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors text-sm"
-                >
-                  <Facebook className="h-4 w-4 flex-shrink-0" />
-                  <span>Facebook</span>
-                </a>
-              </li>
+              {socialProfiles.map(({ name, url, Icon }) => (
+                <li key={name}>
+                  <a href={url} target="_blank" rel="noopener noreferrer"
+                    className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors text-sm rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                    <Icon className="h-4 w-4 flex-shrink-0" aria-hidden="true" />
+                    <span>{name}</span>
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

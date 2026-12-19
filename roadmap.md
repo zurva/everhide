@@ -20,3 +20,6 @@
 - [x] Create the sample-inspired certificates page with four supplied badges and the original ISO certificate.
 - [x] Label the LCCI, FBR, and TDAP badges using the owner’s confirmation.
 - [x] Connect page navigation and verify desktop/mobile layout, certificate enlargement, and exact PDF download.
+
+- [x] Add the four official social links with grouped header icons and update footer, Contact, and homepage metadata.
+- [x] Verify desktop and mobile layouts and all social link destinations.

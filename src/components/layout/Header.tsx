@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Phone, Mail, Menu, X } from "lucide-react";
+import SocialLinks from "@/components/SocialLinks";
 import { Button } from "@/components/ui/button";
 import shieldLogo from "@/assets/everhide-shield-logo.jpeg";
 import textLogo from "@/assets/everhide-text-logo.jpeg";
@@ -49,7 +50,7 @@ const Header = () => {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-1">
+          <nav className="hidden xl:flex items-center gap-1">
             {navLinks.map((link) => {
               const isActive = location.pathname === link.path;
               return (
@@ -75,6 +76,7 @@ const Header = () => {
 
           {/* Right Section */}
           <div className="flex items-center gap-3">
+            <SocialLinks className="hidden xl:flex border-r border-border pr-3" />
             {/* Get a Quote Button */}
             <Link to="/contact">
               <Button className="hidden sm:flex">
@@ -86,7 +88,7 @@ const Header = () => {
             <Button
               variant="ghost"
               size="icon"
-              className="lg:hidden"
+              className="xl:hidden"
               aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={isMenuOpen}
               aria-controls="mobile-navigation"
@@ -118,6 +120,7 @@ const Header = () => {
                   </Link>
                 );
               })}
+              <SocialLinks className="mt-3 border-t border-border pt-3" />
               <Link to="/contact" onClick={() => setIsMenuOpen(false)} className="sm:hidden">
                 <Button className="w-full mt-2">Get a Quote</Button>
               </Link>

@@ -10,6 +10,8 @@ import CatalogCTA from "@/components/CatalogCTA";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
 import CTASection from "@/components/home/CTASection";
 
+import { socialProfiles } from "@/components/SocialLinks";
+
 const Index = () => {
   const orgSchema = {
     "@context": "https://schema.org",
@@ -32,11 +34,7 @@ const Index = () => {
       contactType: "sales",
       areaServed: ["US", "EU", "GB", "AU", "CA"],
     },
-    sameAs: [
-      "https://www.linkedin.com/company/everhideglobal/",
-      "https://www.instagram.com/everhideglobal/",
-      "https://www.facebook.com/share/1CJRGC9feZ/",
-    ],
+    sameAs: socialProfiles.map(({ url }) => url),
   };
 
   return (
