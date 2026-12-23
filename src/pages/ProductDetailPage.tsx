@@ -83,6 +83,10 @@ import ehMbg005_1 from "@/assets/eh-mbg-005-1.png";
 import ehMbg005_2 from "@/assets/eh-mbg-005-2.png";
 import ehMbg005_3 from "@/assets/eh-mbg-005-3.png";
 import ehMbg005_4 from "@/assets/eh-mbg-005-4.png";
+import ehMbg005_8 from "@/assets/eh-mbg-005-8.webp";
+import ehMbg005_9 from "@/assets/eh-mbg-005-9.webp";
+import ehMbg005_10 from "@/assets/eh-mbg-005-10.webp";
+import ehMbg005_11 from "@/assets/eh-mbg-005-11.webp";
 import ehMbg006Main from "@/assets/eh-mbg-006-main.webp";
 import ehMbg006_1 from "@/assets/eh-mbg-006-1.png";
 import ehMbg006_2 from "@/assets/eh-mbg-006-2.png";
@@ -788,7 +792,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Short Cuff Leather Motorcycle Gloves with Dual TPU Knuckle & Palm Slider Protection",
     productCode: "EH-MBG-005",
     category: "Biker Gloves",
-    images: [ehMbg005Main, ehMbg005_1, ehMbg005_2, ehMbg005_3, ehMbg005_4],
+    images: [ehMbg005Main, ehMbg005_1, ehMbg005_2, ehMbg005_3, ehMbg005_4, ehMbg005_8, ehMbg005_9, ehMbg005_10, ehMbg005_11],
     description: "Manufactured from 100% genuine soft cowhide leather with a thickness of 0.7–0.8mm, designed for sport riding, daily performance use, and impact protection.\n\n• Front: Combination of genuine cowhide leather, 4-way stretch fabric, and synthetic Amara\n• Back: Reinforced leather shell with dual TPU knuckle protection\n• Leather Thickness: 0.7–0.8mm premium-grade cowhide\n• Lining: Thin polyester lining with foam padding for comfort\n• Stretch Panels: 4-way stretch fabric between fingers for relaxed fit and flexibility\n• Knuckle Protection: Dual TPU knuckle protectors with integrated air vents\n• Palm Protection: Hard palm slider for impact resistance\n• Grip Area: Synthetic printed Amara palm reinforcement for improved control\n• Wrist Protection: Leather bulky padding at wrist for impact absorption\n• Closure: Adjustable Velcro wrist strap for secure fit\n• Reflective Details: S/Lite reflective piping for visibility under light\n• Touch Points: Touchscreen-compatible fabric at finger and thumb\n• Logo Branding: Branding at wrist area (front & back – OEM customization available)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Grey\nBlack / Red\nBlack / Blue\nBlack / Orange\nBlack / Yellow\n\nSpecial Finishes & Custom Options: Special colors can be made on the request of buyers\n\n• Sizes: S to 3XL\n• Custom Orders: Special sizes available at additional cost\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather + 4-Way Stretch Fabric + Synthetic Amara, Dual TPU Knuckle Protection, Foam-Padded Polyester Lining",
     colors: [
