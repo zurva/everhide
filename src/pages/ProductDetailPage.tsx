@@ -151,6 +151,9 @@ import ehDg001_4 from "@/assets/eh-dg-001-4.png";
 import ehDg001_5 from "@/assets/eh-dg-001-5.png";
 import ehDg001_6 from "@/assets/eh-dg-001-6.png";
 import ehDg001_7 from "@/assets/eh-dg-001-7.png";
+import ehDg001_8 from "@/assets/eh-dg-001-8.webp";
+import ehDg001_9 from "@/assets/eh-dg-001-9.webp";
+import ehDg001_10 from "@/assets/eh-dg-001-10.webp";
 import ehDg002Main from "@/assets/eh-dg-002-main.webp";
 import ehDg002_1 from "@/assets/eh-dg-002-1.png";
 import ehDg002_2 from "@/assets/eh-dg-002-2.png";
@@ -1227,7 +1230,7 @@ const productsData: Record<string, {
     name: "Unisex Black Leather Dressing Gloves – Genuine Cowhide Winter Gloves",
     productCode: "EH-DG-001",
     category: "Dressing Gloves",
-    images: [ehDg001Main, ehDg001_1, ehDg001_2, ehDg001_3, ehDg001_4, ehDg001_5, ehDg001_6, ehDg001_7],
+    images: [ehDg001Main, ehDg001_1, ehDg001_2, ehDg001_3, ehDg001_4, ehDg001_5, ehDg001_6, ehDg001_7, ehDg001_8, ehDg001_9, ehDg001_10],
     description: "Made from 100% genuine super-soft cowhide leather with a thickness of 0.6–0.7mm, ensuring durability, flexibility, and long-lasting comfort.\n\n• Front: Smooth premium cowhide leather\n• Back: Elegant stitched design lines on back of hand\n• Leather Thickness: 0.6–0.7mm premium-grade cowhide\n• Lining: Soft foam lining for insulation and warmth\n• Closure: Adjustable leather strap with button and buckle fastening\n• Wrist Fit: Secure adjustable strap for customized fit\n• Touch Points: Touchscreen-compatible fabric for smartphone use\n• Design: High-class fashion gloves tailored for men\n• Color Options: Available in different color combinations (Black, Brown, Navy Blue, Burgundy / Merlot, Mocha Mousse, Chestnut Brown, Electric Blue, Deep Forest, Pewter Grey, Apricot Crush, Italian Plum)\n• Sizes: Available from XS to 3XL\n• Usage: Friendly and reliable hand cover during severe winter\n• Custom Orders: Custom sizing and private labeling available on request\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather, Soft Foam Insulation Lining",
     colors: [
