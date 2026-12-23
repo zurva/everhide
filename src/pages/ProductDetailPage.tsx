@@ -51,54 +51,37 @@ import ehMbg001_1 from "@/assets/eh-mbg-001-1.png";
 import ehMbg001_2 from "@/assets/eh-mbg-001-2.png";
 import ehMbg001_3 from "@/assets/eh-mbg-001-3.png";
 import ehMbg001_4 from "@/assets/eh-mbg-001-4.png";
-import ehMbg001_5 from "@/assets/eh-mbg-001-5.png";
-import ehMbg001_6 from "@/assets/eh-mbg-001-6.png";
-import ehMbg001_7 from "@/assets/eh-mbg-001-7.png";
+import ehMbg001_8 from "@/assets/eh-mbg-001-8.webp";
+import ehMbg001_9 from "@/assets/eh-mbg-001-9.webp";
+import ehMbg001_10 from "@/assets/eh-mbg-001-10.webp";
+import ehMbg001_11 from "@/assets/eh-mbg-001-11.webp";
 import ehMbg002Main from "@/assets/eh-mbg-002-main.webp";
 import ehMbg002_1 from "@/assets/eh-mbg-002-1.webp";
-import ehMbg002_2 from "@/assets/eh-mbg-002-2.webp";
-import ehMbg002_3 from "@/assets/eh-mbg-002-3.webp";
-import ehMbg002_4 from "@/assets/eh-mbg-002-4.webp";
 import ehMbg003Main from "@/assets/eh-mbg-003-main.webp";
 import ehMbg003_1 from "@/assets/eh-mbg-003-1.png";
 import ehMbg003_2 from "@/assets/eh-mbg-003-2.png";
 import ehMbg003_3 from "@/assets/eh-mbg-003-3.png";
 import ehMbg003_4 from "@/assets/eh-mbg-003-4.png";
-import ehMbg003_5 from "@/assets/eh-mbg-003-5.png";
-import ehMbg003_6 from "@/assets/eh-mbg-003-6.png";
-import ehMbg003_7 from "@/assets/eh-mbg-003-7.png";
 import ehMbg004Main from "@/assets/eh-mbg-004-main.webp";
 import ehMbg004_1 from "@/assets/eh-mbg-004-1.png";
 import ehMbg004_2 from "@/assets/eh-mbg-004-2.png";
 import ehMbg004_3 from "@/assets/eh-mbg-004-3.png";
 import ehMbg004_4 from "@/assets/eh-mbg-004-4.png";
-import ehMbg004_5 from "@/assets/eh-mbg-004-5.png";
-import ehMbg004_6 from "@/assets/eh-mbg-004-6.png";
-import ehMbg004_7 from "@/assets/eh-mbg-004-7.png";
 import ehMbg005Main from "@/assets/eh-mbg-005-main.webp";
 import ehMbg005_1 from "@/assets/eh-mbg-005-1.png";
 import ehMbg005_2 from "@/assets/eh-mbg-005-2.png";
 import ehMbg005_3 from "@/assets/eh-mbg-005-3.png";
 import ehMbg005_4 from "@/assets/eh-mbg-005-4.png";
-import ehMbg005_5 from "@/assets/eh-mbg-005-5.png";
-import ehMbg005_6 from "@/assets/eh-mbg-005-6.png";
-import ehMbg005_7 from "@/assets/eh-mbg-005-7.png";
 import ehMbg006Main from "@/assets/eh-mbg-006-main.webp";
 import ehMbg006_1 from "@/assets/eh-mbg-006-1.png";
 import ehMbg006_2 from "@/assets/eh-mbg-006-2.png";
 import ehMbg006_3 from "@/assets/eh-mbg-006-3.png";
 import ehMbg006_4 from "@/assets/eh-mbg-006-4.png";
-import ehMbg006_5 from "@/assets/eh-mbg-006-5.png";
-import ehMbg006_6 from "@/assets/eh-mbg-006-6.png";
-import ehMbg006_7 from "@/assets/eh-mbg-006-7.png";
 import ehMbg007Main from "@/assets/eh-mbg-007-main.webp";
 import ehMbg007_1 from "@/assets/eh-mbg-007-1.png";
 import ehMbg007_2 from "@/assets/eh-mbg-007-2.png";
 import ehMbg007_3 from "@/assets/eh-mbg-007-3.png";
 import ehMbg007_4 from "@/assets/eh-mbg-007-4.png";
-import ehMbg007_5 from "@/assets/eh-mbg-007-5.png";
-import ehMbg007_6 from "@/assets/eh-mbg-007-6.png";
-import ehMbg007_7 from "@/assets/eh-mbg-007-7.png";
 import ehPrg004MainAsset from "@/assets/eh-prg-004-main.webp";
 import ehPrg004_1Asset from "@/assets/eh-prg-004-1.webp";
 import ehPrg004_2Asset from "@/assets/eh-prg-004-2.webp";
@@ -109,25 +92,16 @@ import ehMbg008_1 from "@/assets/eh-mbg-008-1.png";
 import ehMbg008_2 from "@/assets/eh-mbg-008-2.png";
 import ehMbg008_3 from "@/assets/eh-mbg-008-3.png";
 import ehMbg008_4 from "@/assets/eh-mbg-008-4.png";
-import ehMbg008_5 from "@/assets/eh-mbg-008-5.png";
-import ehMbg008_6 from "@/assets/eh-mbg-008-6.png";
-import ehMbg008_7 from "@/assets/eh-mbg-008-7.png";
 import ehMbg009Main from "@/assets/eh-mbg-009-main.webp";
 import ehMbg009_1 from "@/assets/eh-mbg-009-1.png";
 import ehMbg009_2 from "@/assets/eh-mbg-009-2.png";
 import ehMbg009_3 from "@/assets/eh-mbg-009-3.png";
 import ehMbg009_4 from "@/assets/eh-mbg-009-4.png";
-import ehMbg009_5 from "@/assets/eh-mbg-009-5.png";
-import ehMbg009_6 from "@/assets/eh-mbg-009-6.png";
-import ehMbg009_7 from "@/assets/eh-mbg-009-7.png";
 import ehFbg010Main from "@/assets/eh-fbg-010-main.webp";
 import ehFbg010_1 from "@/assets/eh-fbg-010-1.png";
 import ehFbg010_2 from "@/assets/eh-fbg-010-2.png";
 import ehFbg010_3 from "@/assets/eh-fbg-010-3.png";
 import ehFbg010_4 from "@/assets/eh-fbg-010-4.png";
-import ehFbg010_5 from "@/assets/eh-fbg-010-5.png";
-import ehFbg010_6 from "@/assets/eh-fbg-010-6.png";
-import ehFbg010_7 from "@/assets/eh-fbg-010-7.png";
 import ehDg001Main from "@/assets/eh-dg-001-main.webp";
 import ehDg001_1 from "@/assets/eh-dg-001-1.png";
 import ehDg001_2 from "@/assets/eh-dg-001-2.png";
@@ -569,7 +543,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Professional Racing Gauntlet Motorbike Leather Gloves",
     productCode: "EH-MBG-001",
     category: "Biker Gloves",
-    images: [ehMbg001Main, ehMbg001_1, ehMbg001_2, ehMbg001_3, ehMbg001_4, ehMbg001_5, ehMbg001_6, ehMbg001_7],
+    images: [ehMbg001Main, ehMbg001_1, ehMbg001_2, ehMbg001_3, ehMbg001_4, ehMbg001_8, ehMbg001_9, ehMbg001_10, ehMbg001_11],
     description: "Made from 100% genuine premium soft cowhide leather with a thickness of 0.7–0.8mm, designed for professional riders who demand superior protection, durability, and performance.\n\n• Front: Genuine soft cowhide leather with TPU molded knuckle armor\n• Back: Hard-shell TPU knuckle protection with reinforced finger guards\n• Leather Thickness: 0.7–0.8mm premium-grade cowhide\n• Liner: Thin poly-foam lining, 100% polyester for comfort and flexibility\n• Stretch Panels: Leather stretch panels under knuckles and thumb for enhanced mobility\n• Cuff: Extended protective gauntlet cuff with impact padding\n• Wrist Fit: Adjustable Velcro wrist closure for secure and precise fit\n• Palm Grip: Synthetic printed Amara reinforcement at palm for improved anti-slip grip\n• Air Vents: Air ventilation system at fingers for breathability\n• Touch Points: Touchscreen-compatible fabric at index finger and thumb\n• Logo Branding: Everhide logo branding at wrist area, front and back (branding customizable on buyer request)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Red / White\nBlack / Orange / White\nBlack / Blue / White\nBlack / Grey / White\nOther colors can be implemented on the request of buyer\n\nSpecial Finishes & Custom Options:\nFull Black (All Black Racing Edition)\nCustom racing color combinations\nOEM private label production available\nCustom logo printing and embossing available for bulk orders\n\n• Sizes: From Small (S) to 3XL\n• Custom Orders: Special sizes possible at extra cost\n• Usage: Professional-grade hand protection for high-speed riding and racing\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather, TPU Hard-Shell Armor, Synthetic Printed Amara, Poly-foam Polyester Lining",
     colors: [
@@ -628,7 +602,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Professional Racing Gauntlet Motorcycle Gloves with Palm Slider Armor",
     productCode: "EH-MBG-002",
     category: "Biker Gloves",
-    images: [ehMbg002Main, ehMbg002_1, ehMbg002_2, ehMbg002_3, ehMbg002_4],
+    images: [ehMbg002Main, ehMbg002_1],
     description: "Made from 100% genuine premium soft cowhide leather with a thickness of 0.7–0.8mm, engineered for professional riders seeking advanced protection, durability, and race-level performance.\n\n• Front: Genuine soft cowhide leather construction\n• Back: Reinforced backhand protection with molded armor panel\n• Leather Thickness: 0.7–0.8mm premium-grade cowhide\n• Liner: Thin poly-foam lining, 100% polyester for comfort and flexibility\n• Stretch Panels: Leather stretch panels under knuckles and thumb for enhanced mobility\n• Knuckle Protection: TPU molded knuckle protection at gauntlet\n• Palm Protection: Hard protective palm slider for impact and abrasion resistance\n• Finger Protection: Reinforced finger pods with air vents and leather tips\n• Air Vents: Ventilation system at fingers for breathability\n• Wrist Fit: Adjustable Velcro wrist closure for secure and snug fit\n• Palm Grip: Synthetic printed Amara reinforcement at palm for improved anti-slip grip\n• Touch Points: Touchscreen-compatible fabric at index finger and thumb\n• Logo Branding: Everhide logo branding at wrist area, front and back (custom branding available for OEM orders)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Grey / White\nBlack / Red / White\nBlack / Blue / White\nFull Black Edition\nOther colors can be implemented on the request of buyer.\n\n• Sizes: From Small (S) to 3XL\n• Custom Orders: Special sizes and OEM customization possible at extra cost\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather, TPU Molded Knuckle Armor, Hard Palm Slider, Synthetic Printed Amara, Poly-foam Polyester Lining",
     colors: [
@@ -686,7 +660,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Cowhide Sport Motorcycle Gloves with Carbon Knuckle Protection",
     productCode: "EH-MBG-003",
     category: "Biker Gloves",
-    images: [ehMbg003Main, ehMbg003_1, ehMbg003_2, ehMbg003_3, ehMbg003_4, ehMbg003_5, ehMbg003_6, ehMbg003_7],
+    images: [ehMbg003Main, ehMbg003_1, ehMbg003_2, ehMbg003_3, ehMbg003_4],
     description: "Made from 100% genuine premium cowhide leather with a thickness of 0.7–0.9mm, designed for sport riding, daily commuting, and warm-weather motorcycle use.\n\n• Front: Genuine cowhide leather with perforation panels for airflow\n• Back: Polyester mesh outer shell combined with leather reinforcement\n• Leather Thickness: 0.7–0.9mm premium-grade cowhide\n• Knuckle Protection: Carbon laminated knuckle protector for impact resistance\n• Finger Design: Pre-curved fingers for natural riding position\n• Ventilation: Molded air vents at fingers and perforated leather panels\n• Liner: Thin polyester lining for comfort\n• Wrist Fit: Adjustable Velcro wrist flap for secure fit\n• Touch Points: Touchscreen-compatible fabric for smartphone use\n• Stitching: Blue contrast thread stitching and piping (custom colors available)\n• Logo Branding: Branding at wrist area (custom OEM branding available)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Orange\nBlack / Red\nBlack / Blue\nBlack / Grey\nBlack / Yellow\nSpecial Finishes & Custom Options are available on the request of the buyer.\n\n• Sizes: XS to 3XL\n• Custom Orders: Special sizes and color customization possible for bulk orders\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather + Polyester Mesh Panels, Carbon Laminated Knuckle Shell, Polyester Lining",
     colors: [
@@ -742,7 +716,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Motorbike Winter/Autumn Riding Gloves",
     productCode: "EH-MBG-004",
     category: "Biker Gloves",
-    images: [ehMbg004Main, ehMbg004_1, ehMbg004_2, ehMbg004_3, ehMbg004_4, ehMbg004_5, ehMbg004_6, ehMbg004_7],
+    images: [ehMbg004Main, ehMbg004_1, ehMbg004_2, ehMbg004_3, ehMbg004_4],
     description: "Made from 100% genuine premium cowhide leather, thickness 0.7–0.8mm, designed for superior comfort, safety, and long-lasting durability.\n\n• Front: Genuine soft cowhide leather construction\n• Back: Decorative stitching design at the back of the hand\n• Leather Thickness: 0.7–0.8mm premium-grade cowhide\n• Liner: Warm and comfortable thin poly-foam lining, 100% polyester\n• Cuff: Extended protective gauntlet cuff for added wrist safety\n• Wrist Fit: Adjustable Velcro wrist closure for a secure and snug fit\n• Touch Points: Touchscreen-compatible fabric at index finger and thumb\n• Palm Grip: Synthetic printed Amara material at palm for better anti-slip grip\n• Air Vents: Perforated air vents on fingers for enhanced breathability\n• Logo Branding: Everhide logo branding on wrist area, front and back (logo branding can be changed if the buyer wants)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Orange\nBlack / Red\nBlack / Blue\nBlack / Grey\nBlack / Yellow\n\nSpecial Finishes & Custom Options:\nFull Black (All Black – Stealth Look)\nCamouflage Variations (on request)\nStonewashed Leather Finishes (available in all base colors)\nCustom color combinations and finishes can be developed on buyer request for bulk orders.\n\n• Sizes: From Small (S) to 3XL\n• Custom Orders: Special sizes and customization possible for an extra cost\n• Usage: Friendly and reliable hand cover during severe winter rides\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather + Carbon Fiber Knuckle Protection, Synthetic Printed Amara Palm, Poly-foam Polyester Lining",
     colors: [
@@ -803,7 +777,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Short Cuff Leather Motorcycle Gloves with Dual TPU Knuckle & Palm Slider Protection",
     productCode: "EH-MBG-005",
     category: "Biker Gloves",
-    images: [ehMbg005Main, ehMbg005_1, ehMbg005_2, ehMbg005_3, ehMbg005_4, ehMbg005_5, ehMbg005_6, ehMbg005_7],
+    images: [ehMbg005Main, ehMbg005_1, ehMbg005_2, ehMbg005_3, ehMbg005_4],
     description: "Manufactured from 100% genuine soft cowhide leather with a thickness of 0.7–0.8mm, designed for sport riding, daily performance use, and impact protection.\n\n• Front: Combination of genuine cowhide leather, 4-way stretch fabric, and synthetic Amara\n• Back: Reinforced leather shell with dual TPU knuckle protection\n• Leather Thickness: 0.7–0.8mm premium-grade cowhide\n• Lining: Thin polyester lining with foam padding for comfort\n• Stretch Panels: 4-way stretch fabric between fingers for relaxed fit and flexibility\n• Knuckle Protection: Dual TPU knuckle protectors with integrated air vents\n• Palm Protection: Hard palm slider for impact resistance\n• Grip Area: Synthetic printed Amara palm reinforcement for improved control\n• Wrist Protection: Leather bulky padding at wrist for impact absorption\n• Closure: Adjustable Velcro wrist strap for secure fit\n• Reflective Details: S/Lite reflective piping for visibility under light\n• Touch Points: Touchscreen-compatible fabric at finger and thumb\n• Logo Branding: Branding at wrist area (front & back – OEM customization available)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Grey\nBlack / Red\nBlack / Blue\nBlack / Orange\nBlack / Yellow\n\nSpecial Finishes & Custom Options: Special colors can be made on the request of buyers\n\n• Sizes: S to 3XL\n• Custom Orders: Special sizes available at additional cost\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather + 4-Way Stretch Fabric + Synthetic Amara, Dual TPU Knuckle Protection, Foam-Padded Polyester Lining",
     colors: [
@@ -862,7 +836,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Summer Motorcycle Gloves with Air Mesh Panels & Molded Knuckle Protection",
     productCode: "EH-MBG-006",
     category: "Biker Gloves",
-    images: [ehMbg006Main, ehMbg006_1, ehMbg006_2, ehMbg006_3, ehMbg006_4, ehMbg006_5, ehMbg006_6, ehMbg006_7],
+    images: [ehMbg006Main, ehMbg006_1, ehMbg006_2, ehMbg006_3, ehMbg006_4],
     description: "Manufactured using premium leather combined with breathable air mesh, Amara, and neoprene, these gloves are specially engineered for summer riding performance, enhanced airflow, and lightweight comfort.\n\n• Front: Combination of leather, air mesh panels, and molded knuckle protection\n• Back: Leather & air mesh construction for ventilation and flexibility\n• Palm: Synthetic printed Amara for improved grip and control\n• Lining: Thin polyester lining with foam padding\n• Ventilation: Air mesh panels across key areas for airflow during hot weather\n• Knuckle Protection: Molded knuckle protector at gauntlet area\n• Finger Protection: Leather air vents at fingers\n• Closure: Adjustable neoprene Velcro wrist strap\n• Fit: Relaxed ergonomic construction for riding comfort\n• Touch Points: Touchscreen-compatible fabric at finger & thumb\n• Logo Branding: Branding at wrist area (OEM customization available)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Grey\nBlack / Red\nBlack / Blue\nBlack / Orange\nBlack / Yellow\n\nSpecial Finishes & Custom Options: Special colors can be made on the request of buyers\n\n• Sizes: S to 3XL\n• Custom Orders: Special sizes available at additional cost\n• Origin: Made in Pakistan",
     material: "Leather + Air Mesh + Amara + Neoprene, Molded Knuckle Protector, Foam-Padded Polyester Lining",
     colors: [
@@ -917,7 +891,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Perforated All Season Short Cuff Leather Motorcycle Gloves",
     productCode: "EH-MBG-007",
     category: "Biker Gloves",
-    images: [ehMbg007Main, ehMbg007_1, ehMbg007_2, ehMbg007_3, ehMbg007_4, ehMbg007_5, ehMbg007_6, ehMbg007_7],
+    images: [ehMbg007Main, ehMbg007_1, ehMbg007_2, ehMbg007_3, ehMbg007_4],
     description: "Manufactured from 100% genuine soft cowhide leather with a thickness of 0.6–0.7mm, specially designed for summer motorcycle riding and warm-weather comfort.\n\n• Front: Fully perforated genuine cowhide leather for enhanced airflow\n• Back: Perforated leather panel across entire back of hand\n• Leather Thickness: 0.6–0.7mm premium-grade cowhide\n• Knuckle Protection: Laminated rubber knuckle protection\n• Finger Tips: Rubber laminated protection at finger tips\n• Palm Area: Soft padded reinforcement at palm for comfort and grip\n• Lining: Very thin half lining for lightweight feel\n• Finger Design: Pre-curved ergonomic fingers for improved fit\n• Closure: Adjustable Velcro wrist strap\n• Touch Points: Touchscreen-compatible fabric for smartphone use\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack\nBrown\nNavy Blue\nBurgundy / Merlot\nMocha Mousse\nChestnut Brown\nElectric Blue\nDeep Forest\nPewter Grey\nApricot Crush\nItalian Plum\nOther colors can also be made on the request of buyer.\n\n• Sizes: XS to 3XL\n• Custom Orders: Special sizes available at additional cost\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather, Laminated Rubber Knuckle Protection, Soft Padded Palm, Thin Half Polyester Lining",
     colors: [
@@ -1044,7 +1018,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Waterproof Motorbike Winter / All-Weather Riding Gloves",
     productCode: "EH-MBG-008",
     category: "Biker Gloves",
-    images: [ehMbg008Main, ehMbg008_1, ehMbg008_2, ehMbg008_3, ehMbg008_4, ehMbg008_5, ehMbg008_6, ehMbg008_7],
+    images: [ehMbg008Main, ehMbg008_1, ehMbg008_2, ehMbg008_3, ehMbg008_4],
     description: "Made from 100% genuine premium cowhide leather, thickness 0.7–0.8mm, combined with technical fabrics and advanced waterproof protection for superior comfort, safety, and durability in cold and wet riding conditions.\n\n• Front: Genuine soft cowhide leather combined with 600D polyester fabric and soft-shell panels for durability and flexibility\n• Back: Protective design with molded knuckle armor and reinforced stitching\n• Leather Thickness: 0.7–0.8mm premium-grade cowhide\n• Fabric Composition: 600D polyester fabric, soft shell, and synthetic Amara used at different functional areas\n• Liner: Heavy poly-fill + foam lining, 100% polyester, for enhanced warmth and insulation\n• Waterproofing: Hipora breathable membrane providing 100% waterproof protection while maintaining airflow\n• Protection: Molded knuckle protection at gauntlet, fingers, and palm to absorb impact during riding\n• Wrist Fit: Double Velcro closure system at wrist area for a secure and adjustable fit\n• Palm Grip: Logo-printed synthetic Amara palm for improved anti-slip grip and control\n• Touch Points: Touchscreen-compatible fabric at finger and thumb for smartphone access\n• Logo Branding: Everhide logo branding at wrist area, front, and back\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Orange\nBlack / Red\nBlack / Blue\nBlack / Grey\nBlack / Yellow\n\nSpecial Finishes & Custom Options:\nFull Black (All Black – Stealth Look)\nCamouflage Variations (on request)\nStonewashed Leather Finishes (available in all base colors)\nCustom color combinations and finishes can be developed on buyer request for bulk orders.\n\n• Sizes: From Small (S) to 3XL\n• Custom Orders: Special sizes and customization possible for an extra cost\n• Usage: Reliable and protective hand cover for winter, rainy, and cold-weather riding\n• Origin: Made in Pakistan",
     material: "Genuine Cowhide Leather, 600D Polyester Fabric, Soft Shell, Synthetic Amara, Hipora Waterproof Membrane, Heavy Poly-fill + Foam Polyester Lining",
     colors: [
@@ -1102,7 +1076,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Fabric Cycling & Biker Gloves with Rubber Knuckle Protection",
     productCode: "EH-MBG-009",
     category: "Biker Gloves",
-    images: [ehMbg009Main, ehMbg009_1, ehMbg009_2, ehMbg009_3, ehMbg009_4, ehMbg009_5, ehMbg009_6, ehMbg009_7],
+    images: [ehMbg009Main, ehMbg009_1, ehMbg009_2, ehMbg009_3, ehMbg009_4],
     description: "Manufactured using high-quality 4-way stretch fabric combined with Amara, neoprene, and leather reinforcements, designed for both motorcycle riding and cycling performance in summer conditions.\n\n• Front: 4-way stretch fabric with leather reinforcement panels under knuckle\n• Back: Stretch fabric construction with silicone printed rubber molded knuckle protection\n• Outer Shell: Combination of 4-way stretch fabric, Amara, neoprene & leather\n• Palm: Fully constructed from Amara fabric with contrast stitching for enhanced grip\n• Finger Protection: Rubber molded protective tips\n• Stretch Panels: Stretch fabric between fingers for improved flexibility and comfort\n• Lining: Thin polyester foam lining suitable for summer use\n• Closure: Adjustable Velcro wrist strap made of Amara\n• Touch Points: Touchscreen-compatible fabric at finger and thumb\n• Logo Branding: Branding at wrist area (OEM customization available)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nGrey / Green\nBlack / Grey\nBlack / Red\nBlack / Blue\nOther colors can be developed on buyer request\n\nSpecial Finishes & Custom Options:\nCustom colors and branding available for bulk orders\n\n• Sizes: S to 3XL\n• Custom Orders: Special sizes available at additional cost\n• Origin: Made in Pakistan",
     material: "4-Way Stretch Fabric, Amara, Neoprene, Leather Reinforcements, Rubber Molded Protection, Thin Polyester Foam Lining",
     colors: [
@@ -1158,7 +1132,7 @@ const productsData: Record<string, {
     name: "Everhide Performance Fabric Cycling & Light Motorcycle Gloves with Soft Shell Construction",
     productCode: "EH-FBG-010",
     category: "Biker Gloves",
-    images: [ehFbg010Main, ehFbg010_1, ehFbg010_2, ehFbg010_3, ehFbg010_4, ehFbg010_5, ehFbg010_6, ehFbg010_7],
+    images: [ehFbg010Main, ehFbg010_1, ehFbg010_2, ehFbg010_3, ehFbg010_4],
     description: "Manufactured using high-quality soft shell fabric combined with Amara reinforcement, these gloves are designed for multi-purpose riding including cycling and light motorcycle use. The lightweight structure ensures flexibility, breathability, and everyday comfort.\n\n• Front: Soft shell fabric with foam padded finger sections\n• Back: Soft shell outer with heat transfer printed design\n• Palm: Amara fabric reinforcement for enhanced grip and durability\n• Lining: Light foam padding for comfort during extended riding\n• Finger Construction: Pre-shaped with stretch fabric inserts between fingers\n• Knuckle Area: Soft padded knuckle protection\n• Grip Area: Amara palm with soft foam cushioning\n• Closure: Adjustable Velcro wrist strap for secure fit\n• Touch Points: Touchscreen-compatible fabric at finger and thumb\n• Logo Branding: Heat transfer logo at wrist and back (OEM customization available)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Orange\nBlack / Grey\nBlack / Red\nBlack / Blue\nOther colors can be developed on buyer request\n\n• Sizes: XS to 3XL\n• Origin: Made in Pakistan",
     material: "Soft Shell Fabric, Amara Palm, Soft Foam Palm & Knuckle Padding, Adjustable Velcro Strap",
     colors: [
