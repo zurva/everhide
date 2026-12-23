@@ -92,6 +92,9 @@ import ehMbg006_1 from "@/assets/eh-mbg-006-1.png";
 import ehMbg006_2 from "@/assets/eh-mbg-006-2.png";
 import ehMbg006_3 from "@/assets/eh-mbg-006-3.png";
 import ehMbg006_4 from "@/assets/eh-mbg-006-4.png";
+import ehMbg006_8 from "@/assets/eh-mbg-006-8.webp";
+import ehMbg006_9 from "@/assets/eh-mbg-006-9.webp";
+import ehMbg006_10 from "@/assets/eh-mbg-006-10.webp";
 import ehMbg007Main from "@/assets/eh-mbg-007-main.webp";
 import ehMbg007_1 from "@/assets/eh-mbg-007-1.png";
 import ehMbg007_2 from "@/assets/eh-mbg-007-2.png";
@@ -851,7 +854,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Summer Motorcycle Gloves with Air Mesh Panels & Molded Knuckle Protection",
     productCode: "EH-MBG-006",
     category: "Biker Gloves",
-    images: [ehMbg006Main, ehMbg006_1, ehMbg006_2, ehMbg006_3, ehMbg006_4],
+    images: [ehMbg006Main, ehMbg006_1, ehMbg006_2, ehMbg006_3, ehMbg006_4, ehMbg006_8, ehMbg006_9, ehMbg006_10],
     description: "Manufactured using premium leather combined with breathable air mesh, Amara, and neoprene, these gloves are specially engineered for summer riding performance, enhanced airflow, and lightweight comfort.\n\n• Front: Combination of leather, air mesh panels, and molded knuckle protection\n• Back: Leather & air mesh construction for ventilation and flexibility\n• Palm: Synthetic printed Amara for improved grip and control\n• Lining: Thin polyester lining with foam padding\n• Ventilation: Air mesh panels across key areas for airflow during hot weather\n• Knuckle Protection: Molded knuckle protector at gauntlet area\n• Finger Protection: Leather air vents at fingers\n• Closure: Adjustable neoprene Velcro wrist strap\n• Fit: Relaxed ergonomic construction for riding comfort\n• Touch Points: Touchscreen-compatible fabric at finger & thumb\n• Logo Branding: Branding at wrist area (OEM customization available)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Grey\nBlack / Red\nBlack / Blue\nBlack / Orange\nBlack / Yellow\n\nSpecial Finishes & Custom Options: Special colors can be made on the request of buyers\n\n• Sizes: S to 3XL\n• Custom Orders: Special sizes available at additional cost\n• Origin: Made in Pakistan",
     material: "Leather + Air Mesh + Amara + Neoprene, Molded Knuckle Protector, Foam-Padded Polyester Lining",
     colors: [
