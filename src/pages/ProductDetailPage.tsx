@@ -118,6 +118,9 @@ import ehPrg004_1Asset from "@/assets/eh-prg-004-1.webp";
 import ehPrg004_2Asset from "@/assets/eh-prg-004-2.webp";
 import ehPrg004_3Asset from "@/assets/eh-prg-004-3.webp";
 import ehPrg004_4Asset from "@/assets/eh-prg-004-4.webp";
+import ehPrg004_5Asset from "@/assets/eh-prg-004-5.webp";
+import ehPrg004_6Asset from "@/assets/eh-prg-004-6.webp";
+import ehPrg004_7Asset from "@/assets/eh-prg-004-7.webp";
 import ehMbg008Main from "@/assets/eh-mbg-008-main.webp";
 import ehMbg008_1 from "@/assets/eh-mbg-008-1.png";
 import ehMbg008_2 from "@/assets/eh-mbg-008-2.png";
@@ -987,7 +990,7 @@ const productsData: Record<string, {
     name: "Everhide Professional Racing Gauntlet Motorcycle Leather Gloves",
     productCode: "EH-PRG-004",
     category: "Biker Gloves",
-    images: [ehPrg004MainAsset, ehPrg004_1Asset, ehPrg004_2Asset, ehPrg004_3Asset, ehPrg004_4Asset],
+    images: [ehPrg004MainAsset, ehPrg004_1Asset, ehPrg004_2Asset, ehPrg004_3Asset, ehPrg004_4Asset, ehPrg004_5Asset, ehPrg004_6Asset, ehPrg004_7Asset],
     description: "Made from 100% genuine cowhide leather with a thickness of 0.7–0.8mm, designed as a professional racing motorcycle glove for riders who demand durability, protection, secure fit, and reliable performance.\n\n• Material: 100% genuine cowhide leather\n• Leather Thickness: 0.7–0.8mm premium cowhide leather\n• Protection: TPU protective padding with carbon-fibre-style protective elements\n• Palm: Reinforced palm construction for improved grip and durability\n• Finger Protection: Protective finger armor with reinforced construction\n• Wrist Protection: Extended protective gauntlet cuff with reinforced wrist area\n• Cuff: Long racing-style gauntlet cuff for extended wrist protection\n• Wrist Fit: Adjustable wrist closure for a secure and precise fit\n• Lining: Thin poly-foam lining, 100% polyester for comfort and flexibility\n• Water Resistance: Waterproof construction\n• Breathability: Limited breathability for improved comfort during riding\n• Touchscreen Capability: Touchscreen-compatible fingertips\n• Construction: Professional racing glove construction designed for high-speed riding\n• Season: All-season professional racing glove; may feel warm during hot summer conditions\n• Certification: Made by EVERHIDE, an ISO-certified manufacturer\n• Logo Branding: Everhide branding; custom branding available on buyer request\n• Color Options: Fully customizable color combinations\n\nStandard Color Options:\nBlack / Blue / White\nBlack / Red / White\nBlack / Yellow / White\nBlack / Green / White\nAll Black\nAll White\nCustom color combinations\nOther colors can be implemented on the request of buyer.\n\nSpecial Finishes & Custom Options:\nCustom Racing Colors: Any color combination can be produced according to buyer requirements\nOEM Private Label: OEM/private-label production available\nCustom Branding: Custom logo printing and branding available for bulk orders\nCustom Design: Buyer-specific color and design combinations available\n\n• Sizes: All sizes available\n• Custom Sizes: Special sizing can be produced according to buyer requirements\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather, TPU Carbon-Look Protective Padding, Cowhide Leather Lining",
     colors: [
