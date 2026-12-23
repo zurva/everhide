@@ -75,6 +75,9 @@ import ehMbg004_1 from "@/assets/eh-mbg-004-1.png";
 import ehMbg004_2 from "@/assets/eh-mbg-004-2.png";
 import ehMbg004_3 from "@/assets/eh-mbg-004-3.png";
 import ehMbg004_4 from "@/assets/eh-mbg-004-4.png";
+import ehMbg004_8 from "@/assets/eh-mbg-004-8.webp";
+import ehMbg004_9 from "@/assets/eh-mbg-004-9.webp";
+import ehMbg004_10 from "@/assets/eh-mbg-004-10.webp";
 import ehMbg005Main from "@/assets/eh-mbg-005-main.webp";
 import ehMbg005_1 from "@/assets/eh-mbg-005-1.png";
 import ehMbg005_2 from "@/assets/eh-mbg-005-2.png";
@@ -724,7 +727,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Motorbike Winter/Autumn Riding Gloves",
     productCode: "EH-MBG-004",
     category: "Biker Gloves",
-    images: [ehMbg004Main, ehMbg004_1, ehMbg004_2, ehMbg004_3, ehMbg004_4],
+    images: [ehMbg004Main, ehMbg004_1, ehMbg004_2, ehMbg004_3, ehMbg004_4, ehMbg004_8, ehMbg004_9, ehMbg004_10],
     description: "Made from 100% genuine premium cowhide leather, thickness 0.7–0.8mm, designed for superior comfort, safety, and long-lasting durability.\n\n• Front: Genuine soft cowhide leather construction\n• Back: Decorative stitching design at the back of the hand\n• Leather Thickness: 0.7–0.8mm premium-grade cowhide\n• Liner: Warm and comfortable thin poly-foam lining, 100% polyester\n• Cuff: Extended protective gauntlet cuff for added wrist safety\n• Wrist Fit: Adjustable Velcro wrist closure for a secure and snug fit\n• Touch Points: Touchscreen-compatible fabric at index finger and thumb\n• Palm Grip: Synthetic printed Amara material at palm for better anti-slip grip\n• Air Vents: Perforated air vents on fingers for enhanced breathability\n• Logo Branding: Everhide logo branding on wrist area, front and back (logo branding can be changed if the buyer wants)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Orange\nBlack / Red\nBlack / Blue\nBlack / Grey\nBlack / Yellow\n\nSpecial Finishes & Custom Options:\nFull Black (All Black – Stealth Look)\nCamouflage Variations (on request)\nStonewashed Leather Finishes (available in all base colors)\nCustom color combinations and finishes can be developed on buyer request for bulk orders.\n\n• Sizes: From Small (S) to 3XL\n• Custom Orders: Special sizes and customization possible for an extra cost\n• Usage: Friendly and reliable hand cover during severe winter rides\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather + Carbon Fiber Knuckle Protection, Synthetic Printed Amara Palm, Poly-foam Polyester Lining",
     colors: [
