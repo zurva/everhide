@@ -55,13 +55,10 @@ import ehMbg001_5 from "@/assets/eh-mbg-001-5.png";
 import ehMbg001_6 from "@/assets/eh-mbg-001-6.png";
 import ehMbg001_7 from "@/assets/eh-mbg-001-7.png";
 import ehMbg002Main from "@/assets/eh-mbg-002-main.webp";
-import ehMbg002_1 from "@/assets/eh-mbg-002-1.png";
-import ehMbg002_2 from "@/assets/eh-mbg-002-2.png";
-import ehMbg002_3 from "@/assets/eh-mbg-002-3.png";
-import ehMbg002_4 from "@/assets/eh-mbg-002-4.png";
-import ehMbg002_5 from "@/assets/eh-mbg-002-5.png";
-import ehMbg002_6 from "@/assets/eh-mbg-002-6.png";
-import ehMbg002_7 from "@/assets/eh-mbg-002-7.png";
+import ehMbg002_1 from "@/assets/eh-mbg-002-1.webp";
+import ehMbg002_2 from "@/assets/eh-mbg-002-2.webp";
+import ehMbg002_3 from "@/assets/eh-mbg-002-3.webp";
+import ehMbg002_4 from "@/assets/eh-mbg-002-4.webp";
 import ehMbg003Main from "@/assets/eh-mbg-003-main.webp";
 import ehMbg003_1 from "@/assets/eh-mbg-003-1.png";
 import ehMbg003_2 from "@/assets/eh-mbg-003-2.png";
@@ -631,7 +628,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Professional Racing Gauntlet Motorcycle Gloves with Palm Slider Armor",
     productCode: "EH-MBG-002",
     category: "Biker Gloves",
-    images: [ehMbg002Main, ehMbg002_1, ehMbg002_2, ehMbg002_3, ehMbg002_4, ehMbg002_5, ehMbg002_6, ehMbg002_7],
+    images: [ehMbg002Main, ehMbg002_1, ehMbg002_2, ehMbg002_3, ehMbg002_4],
     description: "Made from 100% genuine premium soft cowhide leather with a thickness of 0.7–0.8mm, engineered for professional riders seeking advanced protection, durability, and race-level performance.\n\n• Front: Genuine soft cowhide leather construction\n• Back: Reinforced backhand protection with molded armor panel\n• Leather Thickness: 0.7–0.8mm premium-grade cowhide\n• Liner: Thin poly-foam lining, 100% polyester for comfort and flexibility\n• Stretch Panels: Leather stretch panels under knuckles and thumb for enhanced mobility\n• Knuckle Protection: TPU molded knuckle protection at gauntlet\n• Palm Protection: Hard protective palm slider for impact and abrasion resistance\n• Finger Protection: Reinforced finger pods with air vents and leather tips\n• Air Vents: Ventilation system at fingers for breathability\n• Wrist Fit: Adjustable Velcro wrist closure for secure and snug fit\n• Palm Grip: Synthetic printed Amara reinforcement at palm for improved anti-slip grip\n• Touch Points: Touchscreen-compatible fabric at index finger and thumb\n• Logo Branding: Everhide logo branding at wrist area, front and back (custom branding available for OEM orders)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Grey / White\nBlack / Red / White\nBlack / Blue / White\nFull Black Edition\nOther colors can be implemented on the request of buyer.\n\n• Sizes: From Small (S) to 3XL\n• Custom Orders: Special sizes and OEM customization possible at extra cost\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather, TPU Molded Knuckle Armor, Hard Palm Slider, Synthetic Printed Amara, Poly-foam Polyester Lining",
     colors: [
