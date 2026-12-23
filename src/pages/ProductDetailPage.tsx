@@ -100,6 +100,8 @@ import ehMbg007_1 from "@/assets/eh-mbg-007-1.png";
 import ehMbg007_2 from "@/assets/eh-mbg-007-2.png";
 import ehMbg007_3 from "@/assets/eh-mbg-007-3.png";
 import ehMbg007_4 from "@/assets/eh-mbg-007-4.png";
+import ehMbg007_8 from "@/assets/eh-mbg-007-8.webp";
+import ehMbg007_9 from "@/assets/eh-mbg-007-9.webp";
 import ehPrg004MainAsset from "@/assets/eh-prg-004-main.webp";
 import ehPrg004_1Asset from "@/assets/eh-prg-004-1.webp";
 import ehPrg004_2Asset from "@/assets/eh-prg-004-2.webp";
@@ -909,7 +911,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Perforated All Season Short Cuff Leather Motorcycle Gloves",
     productCode: "EH-MBG-007",
     category: "Biker Gloves",
-    images: [ehMbg007Main, ehMbg007_1, ehMbg007_2, ehMbg007_3, ehMbg007_4],
+    images: [ehMbg007Main, ehMbg007_1, ehMbg007_2, ehMbg007_3, ehMbg007_4, ehMbg007_8, ehMbg007_9],
     description: "Manufactured from 100% genuine soft cowhide leather with a thickness of 0.6–0.7mm, specially designed for summer motorcycle riding and warm-weather comfort.\n\n• Front: Fully perforated genuine cowhide leather for enhanced airflow\n• Back: Perforated leather panel across entire back of hand\n• Leather Thickness: 0.6–0.7mm premium-grade cowhide\n• Knuckle Protection: Laminated rubber knuckle protection\n• Finger Tips: Rubber laminated protection at finger tips\n• Palm Area: Soft padded reinforcement at palm for comfort and grip\n• Lining: Very thin half lining for lightweight feel\n• Finger Design: Pre-curved ergonomic fingers for improved fit\n• Closure: Adjustable Velcro wrist strap\n• Touch Points: Touchscreen-compatible fabric for smartphone use\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack\nBrown\nNavy Blue\nBurgundy / Merlot\nMocha Mousse\nChestnut Brown\nElectric Blue\nDeep Forest\nPewter Grey\nApricot Crush\nItalian Plum\nOther colors can also be made on the request of buyer.\n\n• Sizes: XS to 3XL\n• Custom Orders: Special sizes available at additional cost\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather, Laminated Rubber Knuckle Protection, Soft Padded Palm, Thin Half Polyester Lining",
     colors: [
