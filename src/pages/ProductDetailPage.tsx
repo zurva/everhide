@@ -112,6 +112,8 @@ import ehMbg008_1 from "@/assets/eh-mbg-008-1.png";
 import ehMbg008_2 from "@/assets/eh-mbg-008-2.png";
 import ehMbg008_3 from "@/assets/eh-mbg-008-3.png";
 import ehMbg008_4 from "@/assets/eh-mbg-008-4.png";
+import ehMbg008_8 from "@/assets/eh-mbg-008-8.webp";
+import ehMbg008_9 from "@/assets/eh-mbg-008-9.webp";
 import ehMbg009Main from "@/assets/eh-mbg-009-main.webp";
 import ehMbg009_1 from "@/assets/eh-mbg-009-1.png";
 import ehMbg009_2 from "@/assets/eh-mbg-009-2.png";
@@ -1038,7 +1040,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Waterproof Motorbike Winter / All-Weather Riding Gloves",
     productCode: "EH-MBG-008",
     category: "Biker Gloves",
-    images: [ehMbg008Main, ehMbg008_1, ehMbg008_2, ehMbg008_3, ehMbg008_4],
+    images: [ehMbg008Main, ehMbg008_1, ehMbg008_2, ehMbg008_3, ehMbg008_4, ehMbg008_8, ehMbg008_9],
     description: "Made from 100% genuine premium cowhide leather, thickness 0.7–0.8mm, combined with technical fabrics and advanced waterproof protection for superior comfort, safety, and durability in cold and wet riding conditions.\n\n• Front: Genuine soft cowhide leather combined with 600D polyester fabric and soft-shell panels for durability and flexibility\n• Back: Protective design with molded knuckle armor and reinforced stitching\n• Leather Thickness: 0.7–0.8mm premium-grade cowhide\n• Fabric Composition: 600D polyester fabric, soft shell, and synthetic Amara used at different functional areas\n• Liner: Heavy poly-fill + foam lining, 100% polyester, for enhanced warmth and insulation\n• Waterproofing: Hipora breathable membrane providing 100% waterproof protection while maintaining airflow\n• Protection: Molded knuckle protection at gauntlet, fingers, and palm to absorb impact during riding\n• Wrist Fit: Double Velcro closure system at wrist area for a secure and adjustable fit\n• Palm Grip: Logo-printed synthetic Amara palm for improved anti-slip grip and control\n• Touch Points: Touchscreen-compatible fabric at finger and thumb for smartphone access\n• Logo Branding: Everhide logo branding at wrist area, front, and back\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Orange\nBlack / Red\nBlack / Blue\nBlack / Grey\nBlack / Yellow\n\nSpecial Finishes & Custom Options:\nFull Black (All Black – Stealth Look)\nCamouflage Variations (on request)\nStonewashed Leather Finishes (available in all base colors)\nCustom color combinations and finishes can be developed on buyer request for bulk orders.\n\n• Sizes: From Small (S) to 3XL\n• Custom Orders: Special sizes and customization possible for an extra cost\n• Usage: Reliable and protective hand cover for winter, rainy, and cold-weather riding\n• Origin: Made in Pakistan",
     material: "Genuine Cowhide Leather, 600D Polyester Fabric, Soft Shell, Synthetic Amara, Hipora Waterproof Membrane, Heavy Poly-fill + Foam Polyester Lining",
     colors: [
