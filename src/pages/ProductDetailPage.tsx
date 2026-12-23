@@ -119,6 +119,7 @@ import ehMbg009_1 from "@/assets/eh-mbg-009-1.png";
 import ehMbg009_2 from "@/assets/eh-mbg-009-2.png";
 import ehMbg009_3 from "@/assets/eh-mbg-009-3.png";
 import ehMbg009_4 from "@/assets/eh-mbg-009-4.png";
+import ehMbg009_8 from "@/assets/eh-mbg-009-8.webp";
 import ehFbg010Main from "@/assets/eh-fbg-010-main.webp";
 import ehFbg010_1 from "@/assets/eh-fbg-010-1.png";
 import ehFbg010_2 from "@/assets/eh-fbg-010-2.png";
@@ -1098,7 +1099,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Fabric Cycling & Biker Gloves with Rubber Knuckle Protection",
     productCode: "EH-MBG-009",
     category: "Biker Gloves",
-    images: [ehMbg009Main, ehMbg009_1, ehMbg009_2, ehMbg009_3, ehMbg009_4],
+    images: [ehMbg009Main, ehMbg009_1, ehMbg009_2, ehMbg009_3, ehMbg009_4, ehMbg009_8],
     description: "Manufactured using high-quality 4-way stretch fabric combined with Amara, neoprene, and leather reinforcements, designed for both motorcycle riding and cycling performance in summer conditions.\n\n• Front: 4-way stretch fabric with leather reinforcement panels under knuckle\n• Back: Stretch fabric construction with silicone printed rubber molded knuckle protection\n• Outer Shell: Combination of 4-way stretch fabric, Amara, neoprene & leather\n• Palm: Fully constructed from Amara fabric with contrast stitching for enhanced grip\n• Finger Protection: Rubber molded protective tips\n• Stretch Panels: Stretch fabric between fingers for improved flexibility and comfort\n• Lining: Thin polyester foam lining suitable for summer use\n• Closure: Adjustable Velcro wrist strap made of Amara\n• Touch Points: Touchscreen-compatible fabric at finger and thumb\n• Logo Branding: Branding at wrist area (OEM customization available)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nGrey / Green\nBlack / Grey\nBlack / Red\nBlack / Blue\nOther colors can be developed on buyer request\n\nSpecial Finishes & Custom Options:\nCustom colors and branding available for bulk orders\n\n• Sizes: S to 3XL\n• Custom Orders: Special sizes available at additional cost\n• Origin: Made in Pakistan",
     material: "4-Way Stretch Fabric, Amara, Neoprene, Leather Reinforcements, Rubber Molded Protection, Thin Polyester Foam Lining",
     colors: [
