@@ -172,6 +172,9 @@ import ehDg003_4 from "@/assets/eh-dg-003-4.png";
 import ehDg003_5 from "@/assets/eh-dg-003-5.png";
 import ehDg003_6 from "@/assets/eh-dg-003-6.png";
 import ehDg003_7 from "@/assets/eh-dg-003-7.png";
+import ehDg003_8 from "@/assets/eh-dg-003-8.webp";
+import ehDg003_9 from "@/assets/eh-dg-003-9.webp";
+import ehDg003_10 from "@/assets/eh-dg-003-10.webp";
 import ehBg001Main from "@/assets/eh-bg-001-main.webp";
 import ehBg001_1 from "@/assets/eh-bg-001-1.png";
 import ehBg001_2 from "@/assets/eh-bg-001-2.png";
@@ -1346,7 +1349,7 @@ const productsData: Record<string, {
     name: "Dressing Gloves – Genuine Leather Winter Gloves",
     productCode: "EH-DG-003",
     category: "Dressing Gloves",
-    images: [ehDg003Main, ehDg003_1, ehDg003_2, ehDg003_3, ehDg003_4, ehDg003_5, ehDg003_6, ehDg003_7],
+    images: [ehDg003Main, ehDg003_1, ehDg003_2, ehDg003_3, ehDg003_4, ehDg003_5, ehDg003_6, ehDg003_7, ehDg003_8, ehDg003_9, ehDg003_10],
     description: "Made from 100% genuine super-soft cowhide leather, thickness 0.5–0.6mm, ensuring premium comfort and durability.\n\n• Front: Super-soft genuine cowhide leather\n• Back: Decorative stitching design at the back of the hand\n• Leather Thickness: 0.5–0.6mm premium-grade cowhide\n• Liner: Warm and comfortable insulated faux-fur lining\n• Cuff: Wider extended fur cuff for enhanced warmth\n• Wrist Fit: Elasticized wrist closure for snug grip\n• Touch Points: Touchscreen-compatible fabric at finger and thumb\n• Color Options: Available in different color combinations (Black, Brown, Navy Blue, Burgundy / Merlot, Mocha Mousse, Chestnut Brown, Electric Blue, Deep Forest, Pewter Grey, Apricot Crush, Italian Plum)\n• Sizes: From Small (S) to 3XL\n• Custom Orders: Special sizes and customization possible for an extra cost\n• Usage: Friendly and reliable hand cover during severe winter\n• Origin: Made in Pakistan",
     material: "Genuine Cowhide Leather with Faux-Fur Lining",
     colors: [
