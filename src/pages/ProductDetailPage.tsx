@@ -66,6 +66,10 @@ import ehMbg003_1 from "@/assets/eh-mbg-003-1.png";
 import ehMbg003_2 from "@/assets/eh-mbg-003-2.png";
 import ehMbg003_3 from "@/assets/eh-mbg-003-3.png";
 import ehMbg003_4 from "@/assets/eh-mbg-003-4.png";
+import ehMbg003_8 from "@/assets/eh-mbg-003-8.webp";
+import ehMbg003_9 from "@/assets/eh-mbg-003-9.webp";
+import ehMbg003_10 from "@/assets/eh-mbg-003-10.webp";
+import ehMbg003_11 from "@/assets/eh-mbg-003-11.webp";
 import ehMbg004Main from "@/assets/eh-mbg-004-main.webp";
 import ehMbg004_1 from "@/assets/eh-mbg-004-1.png";
 import ehMbg004_2 from "@/assets/eh-mbg-004-2.png";
@@ -664,7 +668,7 @@ const productsData: Record<string, {
     name: "Everhide Premium Cowhide Sport Motorcycle Gloves with Carbon Knuckle Protection",
     productCode: "EH-MBG-003",
     category: "Biker Gloves",
-    images: [ehMbg003Main, ehMbg003_1, ehMbg003_2, ehMbg003_3, ehMbg003_4],
+    images: [ehMbg003Main, ehMbg003_1, ehMbg003_2, ehMbg003_3, ehMbg003_4, ehMbg003_8, ehMbg003_9, ehMbg003_10, ehMbg003_11],
     description: "Made from 100% genuine premium cowhide leather with a thickness of 0.7–0.9mm, designed for sport riding, daily commuting, and warm-weather motorcycle use.\n\n• Front: Genuine cowhide leather with perforation panels for airflow\n• Back: Polyester mesh outer shell combined with leather reinforcement\n• Leather Thickness: 0.7–0.9mm premium-grade cowhide\n• Knuckle Protection: Carbon laminated knuckle protector for impact resistance\n• Finger Design: Pre-curved fingers for natural riding position\n• Ventilation: Molded air vents at fingers and perforated leather panels\n• Liner: Thin polyester lining for comfort\n• Wrist Fit: Adjustable Velcro wrist flap for secure fit\n• Touch Points: Touchscreen-compatible fabric for smartphone use\n• Stitching: Blue contrast thread stitching and piping (custom colors available)\n• Logo Branding: Branding at wrist area (custom OEM branding available)\n• Color Options: Available in different color combinations\n\nStandard Color Combinations:\nBlack / Orange\nBlack / Red\nBlack / Blue\nBlack / Grey\nBlack / Yellow\nSpecial Finishes & Custom Options are available on the request of the buyer.\n\n• Sizes: XS to 3XL\n• Custom Orders: Special sizes and color customization possible for bulk orders\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather + Polyester Mesh Panels, Carbon Laminated Knuckle Shell, Polyester Lining",
     colors: [
