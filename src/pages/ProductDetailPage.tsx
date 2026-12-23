@@ -161,6 +161,9 @@ import ehDg002_3 from "@/assets/eh-dg-002-3.png";
 import ehDg002_4 from "@/assets/eh-dg-002-4.png";
 import ehDg002_5 from "@/assets/eh-dg-002-5.png";
 import ehDg002_6 from "@/assets/eh-dg-002-6.png";
+import ehDg002_7 from "@/assets/eh-dg-002-7.webp";
+import ehDg002_8 from "@/assets/eh-dg-002-8.webp";
+import ehDg002_9 from "@/assets/eh-dg-002-9.webp";
 import ehDg003Main from "@/assets/eh-dg-003-main.webp";
 import ehDg003_1 from "@/assets/eh-dg-003-1.png";
 import ehDg003_2 from "@/assets/eh-dg-003-2.png";
@@ -1286,7 +1289,7 @@ const productsData: Record<string, {
     name: "Lady's Brown Leather Dressing Gloves – Genuine Cowhide Winter Gloves",
     productCode: "EH-DG-002",
     category: "Dressing Gloves",
-    images: [ehDg002Main, ehDg002_1, ehDg002_2, ehDg002_3, ehDg002_4, ehDg002_5, ehDg002_6],
+    images: [ehDg002Main, ehDg002_1, ehDg002_2, ehDg002_3, ehDg002_4, ehDg002_5, ehDg002_6, ehDg002_7, ehDg002_8, ehDg002_9],
     description: "Made from 100% genuine super-soft cowhide leather with a thickness of 0.6–0.7mm, offering enhanced durability, flexibility, and premium comfort.\n\n• Front: Smooth premium cowhide leather\n• Back: Decorative stitching lines with elegant metal button detailing\n• Leather Thickness: 0.6–0.7mm high-quality cowhide\n• Lining: Soft foam lining for warmth and insulation\n• Wrist Fit: Elasticized wrist for improved fitting and secure grip\n• Touch Points: Touchscreen-compatible fabric on selected finger for smartphone use\n• Design: High-class fashion design tailored for ladies\n• Color Options: Available in different color combinations (Black, Brown, Navy Blue, Burgundy / Merlot, Mocha Mousse, Chestnut Brown, Electric Blue, Deep Forest, Pewter Grey, Apricot Crush, Italian Plum)\n• Sizes: Available from XS to 2XL\n• Custom Orders: Custom sizes and private labeling available upon request\n• Usage: Friendly and reliable hand cover during severe winter\n• Origin: Made in Pakistan",
     material: "Genuine Soft Leather, Soft Foam Insulation",
     colors: [
