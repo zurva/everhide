@@ -1898,7 +1898,9 @@ const ProductDetailPage = () => {
                     </div>
                     <div>
                       <p className="text-xs text-muted-foreground">Material</p>
-                      <p className="font-semibold text-sm leading-tight">Premium Leather</p>
+                      <p className="font-semibold text-sm leading-tight">
+                        {product.productCode === "EH-MBG-009" || product.productCode === "EH-FBG-010" ? "Fabric" : "Premium Leather"}
+                      </p>
                     </div>
                   </div>
                 </div>
