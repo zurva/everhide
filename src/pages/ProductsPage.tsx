@@ -191,7 +191,7 @@ const allProducts = [
     categoryLabel: "Biker Gloves",
     image: ehMbg009Main,
     description:
-      "Multi-purpose summer cycling & biker gloves built from 4-way stretch fabric, Amara, neoprene, and leather reinforcements with rubber molded knuckle and finger protection, full Amara palm, stretch fabric between fingers, polyester foam lining, Velcro wrist closure, and touchscreen support.",
+      "Multi-purpose summer cycling & biker gloves built from 4-way stretch fabric, Amara, neoprene, and fabric reinforcements with rubber molded knuckle and finger protection, full Amara palm, stretch fabric between fingers, polyester foam lining, Velcro wrist closure, and touchscreen support.",
   },
   {
     id: "10",
