@@ -11,6 +11,7 @@ const navLinks = [
   { name: "About Us", path: "/about" },
   { name: "Products", path: "/products" },
   { name: "Certificates", path: "/certificates" },
+    { name: "Facility", path: "/facility" },
   { name: "Contact Us", path: "/contact" },
 ];
 

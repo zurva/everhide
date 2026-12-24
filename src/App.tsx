@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -15,6 +16,8 @@ import PrivacyPolicyPage from "./pages/PrivacyPolicyPage";
 import TermsOfServicePage from "./pages/TermsOfServicePage";
 import NotFound from "./pages/NotFound";
 
+const FacilityPage = lazy(() => import("./pages/FacilityPage"));
+
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -28,6 +31,7 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/certificates" element={<CertificatesPage />} />
+          <Route path="/facility" element={<Suspense fallback={<div role="status" className="container-custom py-16">Loading facility…</div>}><FacilityPage /></Suspense>} />
           <Route path="/products" element={<ProductsPage />} />
           <Route path="/products/:id" element={<ProductDetailPage />} />
           

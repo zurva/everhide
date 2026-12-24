@@ -8,3 +8,6 @@
 - Render optional product-specification fields by their supplied names and only when present, so category-specific details remain accurate without invented placeholder values.
 
 - Bundle certificate badge and preview images and serve certificate PDFs from public downloads so external hosting does not depend on Lovable-only asset paths.
+
+- Lazy-load Facility media and mount only the selected external video player after a user click, so other pages avoid its media cost.
+- Keep optimized Facility image public fallbacks alongside CDN pointers because the external live host cannot resolve Lovable-only asset paths.
