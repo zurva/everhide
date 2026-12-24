@@ -148,9 +148,6 @@ import ehDg001_1 from "@/assets/eh-dg-001-1.png";
 import ehDg001_2 from "@/assets/eh-dg-001-2.png";
 import ehDg001_3 from "@/assets/eh-dg-001-3.png";
 import ehDg001_4 from "@/assets/eh-dg-001-4.png";
-import ehDg001_5 from "@/assets/eh-dg-001-5.png";
-import ehDg001_6 from "@/assets/eh-dg-001-6.png";
-import ehDg001_7 from "@/assets/eh-dg-001-7.png";
 import ehDg001_8 from "@/assets/eh-dg-001-8.webp";
 import ehDg001_9 from "@/assets/eh-dg-001-9.webp";
 import ehDg001_10 from "@/assets/eh-dg-001-10.webp";
@@ -159,8 +156,6 @@ import ehDg002_1 from "@/assets/eh-dg-002-1.png";
 import ehDg002_2 from "@/assets/eh-dg-002-2.png";
 import ehDg002_3 from "@/assets/eh-dg-002-3.png";
 import ehDg002_4 from "@/assets/eh-dg-002-4.png";
-import ehDg002_5 from "@/assets/eh-dg-002-5.png";
-import ehDg002_6 from "@/assets/eh-dg-002-6.png";
 import ehDg002_7 from "@/assets/eh-dg-002-7.webp";
 import ehDg002_8 from "@/assets/eh-dg-002-8.webp";
 import ehDg002_9 from "@/assets/eh-dg-002-9.webp";
@@ -169,9 +164,6 @@ import ehDg003_1 from "@/assets/eh-dg-003-1.png";
 import ehDg003_2 from "@/assets/eh-dg-003-2.png";
 import ehDg003_3 from "@/assets/eh-dg-003-3.png";
 import ehDg003_4 from "@/assets/eh-dg-003-4.png";
-import ehDg003_5 from "@/assets/eh-dg-003-5.png";
-import ehDg003_6 from "@/assets/eh-dg-003-6.png";
-import ehDg003_7 from "@/assets/eh-dg-003-7.png";
 import ehDg003_8 from "@/assets/eh-dg-003-8.webp";
 import ehDg003_9 from "@/assets/eh-dg-003-9.webp";
 import ehDg003_10 from "@/assets/eh-dg-003-10.webp";
@@ -1236,7 +1228,7 @@ const productsData: Record<string, {
     name: "Unisex Black Leather Dressing Gloves – Genuine Cowhide Winter Gloves",
     productCode: "EH-DG-001",
     category: "Dressing Gloves",
-    images: [ehDg001Main, ehDg001_1, ehDg001_2, ehDg001_3, ehDg001_4, ehDg001_5, ehDg001_6, ehDg001_7, ehDg001_8, ehDg001_9, ehDg001_10],
+    images: [ehDg001Main, ehDg001_1, ehDg001_2, ehDg001_3, ehDg001_4, ehDg001_8, ehDg001_9, ehDg001_10],
     description: "Made from 100% genuine super-soft cowhide leather with a thickness of 0.6–0.7mm, ensuring durability, flexibility, and long-lasting comfort.\n\n• Front: Smooth premium cowhide leather\n• Back: Elegant stitched design lines on back of hand\n• Leather Thickness: 0.6–0.7mm premium-grade cowhide\n• Lining: Soft foam lining for insulation and warmth\n• Closure: Adjustable leather strap with button and buckle fastening\n• Wrist Fit: Secure adjustable strap for customized fit\n• Touch Points: Touchscreen-compatible fabric for smartphone use\n• Design: High-class fashion gloves tailored for men\n• Color Options: Available in different color combinations (Black, Brown, Navy Blue, Burgundy / Merlot, Mocha Mousse, Chestnut Brown, Electric Blue, Deep Forest, Pewter Grey, Apricot Crush, Italian Plum)\n• Sizes: Available from XS to 3XL\n• Usage: Friendly and reliable hand cover during severe winter\n• Custom Orders: Custom sizing and private labeling available on request\n• Origin: Made in Pakistan",
     material: "100% Genuine Cowhide Leather, Soft Foam Insulation Lining",
     colors: [
@@ -1292,7 +1284,7 @@ const productsData: Record<string, {
     name: "Lady's Brown Leather Dressing Gloves – Genuine Cowhide Winter Gloves",
     productCode: "EH-DG-002",
     category: "Dressing Gloves",
-    images: [ehDg002Main, ehDg002_1, ehDg002_2, ehDg002_3, ehDg002_4, ehDg002_5, ehDg002_6, ehDg002_7, ehDg002_8, ehDg002_9],
+    images: [ehDg002Main, ehDg002_1, ehDg002_2, ehDg002_3, ehDg002_4, ehDg002_7, ehDg002_8, ehDg002_9],
     description: "Made from 100% genuine super-soft cowhide leather with a thickness of 0.6–0.7mm, offering enhanced durability, flexibility, and premium comfort.\n\n• Front: Smooth premium cowhide leather\n• Back: Decorative stitching lines with elegant metal button detailing\n• Leather Thickness: 0.6–0.7mm high-quality cowhide\n• Lining: Soft foam lining for warmth and insulation\n• Wrist Fit: Elasticized wrist for improved fitting and secure grip\n• Touch Points: Touchscreen-compatible fabric on selected finger for smartphone use\n• Design: High-class fashion design tailored for ladies\n• Color Options: Available in different color combinations (Black, Brown, Navy Blue, Burgundy / Merlot, Mocha Mousse, Chestnut Brown, Electric Blue, Deep Forest, Pewter Grey, Apricot Crush, Italian Plum)\n• Sizes: Available from XS to 2XL\n• Custom Orders: Custom sizes and private labeling available upon request\n• Usage: Friendly and reliable hand cover during severe winter\n• Origin: Made in Pakistan",
     material: "Genuine Soft Leather, Soft Foam Insulation",
     colors: [
@@ -1349,7 +1341,7 @@ const productsData: Record<string, {
     name: "Dressing Gloves – Genuine Leather Winter Gloves",
     productCode: "EH-DG-003",
     category: "Dressing Gloves",
-    images: [ehDg003Main, ehDg003_1, ehDg003_2, ehDg003_3, ehDg003_4, ehDg003_5, ehDg003_6, ehDg003_7, ehDg003_8, ehDg003_9, ehDg003_10],
+    images: [ehDg003Main, ehDg003_1, ehDg003_2, ehDg003_3, ehDg003_4, ehDg003_8, ehDg003_9, ehDg003_10],
     description: "Made from 100% genuine super-soft cowhide leather, thickness 0.5–0.6mm, ensuring premium comfort and durability.\n\n• Front: Super-soft genuine cowhide leather\n• Back: Decorative stitching design at the back of the hand\n• Leather Thickness: 0.5–0.6mm premium-grade cowhide\n• Liner: Warm and comfortable insulated faux-fur lining\n• Cuff: Wider extended fur cuff for enhanced warmth\n• Wrist Fit: Elasticized wrist closure for snug grip\n• Touch Points: Touchscreen-compatible fabric at finger and thumb\n• Color Options: Available in different color combinations (Black, Brown, Navy Blue, Burgundy / Merlot, Mocha Mousse, Chestnut Brown, Electric Blue, Deep Forest, Pewter Grey, Apricot Crush, Italian Plum)\n• Sizes: From Small (S) to 3XL\n• Custom Orders: Special sizes and customization possible for an extra cost\n• Usage: Friendly and reliable hand cover during severe winter\n• Origin: Made in Pakistan",
     material: "Genuine Cowhide Leather with Faux-Fur Lining",
     colors: [
