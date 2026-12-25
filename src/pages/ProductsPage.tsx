@@ -35,26 +35,6 @@ import ehWg002Main from "@/assets/eh-wg-002-main.webp";
 
 const allProducts = [
   {
-    id: "25",
-    productCode: "EH-WG-001",
-    name: "Everhide Premium Genuine Soft Leather Working Gloves",
-    category: "working",
-    categoryLabel: "Working Gloves",
-    image: ehWg001Main,
-    description:
-      "Premium soft cowhide driver work gloves with Gunn cut palm, keystone thumb, and shirred elastic wrist for comfort, dexterity, and everyday work.",
-  },
-  {
-    id: "24",
-    productCode: "EH-WG-002",
-    name: "Everhide Soft Leather Palm & Striped Canvas Safety Cuff Rigger Work Gloves",
-    category: "working",
-    categoryLabel: "Working Gloves",
-    image: ehWg002Main,
-    description:
-      "Leather-palm rigger work gloves with a breathable striped cotton canvas back, reinforced fingertips, and a stiffened safety cuff for construction, warehousing, and industrial work.",
-  },
-  {
     id: "21",
     productCode: "EH-PRG-001",
     name: "Everhide Professional Long Cuff Motorcycle Racing Gloves",
@@ -282,6 +262,26 @@ const allProducts = [
     image: ehBg005Main,
     description:
       "Professional lace-up competition boxing gloves – Red Edition in 100% genuine premium cowhide leather. Multi-layer high-density latex foam padding, attached thumb safety, extended lace-up wrist cuff, ergonomic pre-curved fist, moisture-control lining, and professional matte finish. Available in 8oz–16oz and multiple color editions.",
+  },
+  {
+    id: "25",
+    productCode: "EH-WG-001",
+    name: "Everhide Premium Genuine Soft Leather Working Gloves",
+    category: "working",
+    categoryLabel: "Working Gloves",
+    image: ehWg001Main,
+    description:
+      "Premium soft cowhide driver work gloves with Gunn cut palm, keystone thumb, and shirred elastic wrist for comfort, dexterity, and everyday work.",
+  },
+  {
+    id: "24",
+    productCode: "EH-WG-002",
+    name: "Everhide Soft Leather Palm & Striped Canvas Safety Cuff Rigger Work Gloves",
+    category: "working",
+    categoryLabel: "Working Gloves",
+    image: ehWg002Main,
+    description:
+      "Leather-palm rigger work gloves with a breathable striped cotton canvas back, reinforced fingertips, and a stiffened safety cuff for construction, warehousing, and industrial work.",
   },
 ];
 
