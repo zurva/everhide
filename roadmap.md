@@ -27,6 +27,7 @@
 - [x] Fix certificate badge images, document preview, and PDF delivery on external hosting.
 - [x] Verify desktop/mobile images, enlargement, and both original PDF downloads.
 
-- [ ] Create the Facility page with optimized supplied photos and five click-to-play Vimeo videos.
-- [ ] Add Facility navigation, descriptive page metadata, verified video data, and sitemap entry.
-- [ ] Verify desktop/mobile layout, gallery enlargement, deferred players, video availability, and direct page access.
+- [x] Create the Facility page with optimized supplied photos and five click-to-play Vimeo videos.
+- [x] Add Facility navigation, descriptive page metadata, verified video data, and sitemap entry.
+- [x] Verify desktop/mobile layout, gallery enlargement, deferred players, Vimeo metadata availability, and direct page access.
+- [ ] Confirm Vimeo playback on the deployed site; the test connection is restricted by Vimeo.
